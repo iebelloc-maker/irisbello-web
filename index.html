@@ -1149,26 +1149,6 @@
   }
   </script>
   <link rel="stylesheet" href="/css/menu-footer.css?v=1">
-  <style id="mejora-1">
-    /* MEJORA 1 · Inicio: foto limpia a la derecha, texto a la izquierda */
-    .hero { background: var(--azul-tinta); }
-    .hero-foto-flotante { left: 50%; }
-    .hero-foto-flotante::before { display: none; }
-    .hero-foto-flotante img { object-position: 50% 18%; }
-    .hero-main { width: 50%; }
-    .hero-content { max-width: 600px; padding: 0 3.5rem 0 4rem; }
-    .hero-firma { display: none; }
-    .credenciales { background: #0f2340; backdrop-filter: none; -webkit-backdrop-filter: none; }
-    @media (max-width: 768px) {
-      .hero, .hero.hero-fullvh { height: auto !important; min-height: 0; justify-content: flex-start; }
-      .hero-foto-flotante { position: relative; inset: auto; left: 0; height: 100vw; max-height: 480px; flex: none; }
-      .hero-foto-flotante::before { display: block; background: linear-gradient(to bottom, transparent 75%, var(--azul-tinta) 100%); }
-      .hero-foto-flotante img { object-position: 50% 15%; }
-      .hero-main { width: 100%; flex: none; }
-      .hero-content { padding: 8px 24px 40px; }
-    }
-
-  </style>
   <link rel="stylesheet" href="/css/premium.css?v=1">
   <style id="mejora-6">
     /* MEJORA 6 · Inicio: foto grande vertical en "Soy la Dra." */
@@ -1182,6 +1162,21 @@
       .conoceme-bridge-left .bridge-body, .conoceme-bridge-left .bridge-sub { text-align: left; }
     }
 
+  </style>
+  <style id="mejora-1">
+    /* MEJORA 1 · Inicio: sin velo gris sobre la foto (solo una sombra suave detrás del texto) */
+    .hero-foto-flotante::before {
+      background: linear-gradient(90deg, rgba(20,44,75,0.92) 0%, rgba(20,44,75,0.78) 28%, rgba(20,44,75,0) 52%);
+    }
+    .hero-firma-nombre, .hero-firma-titulo { color: var(--azul-tinta) !important; }
+    @media (max-width: 768px) {
+      .hero, .hero.hero-fullvh { height: auto !important; min-height: 0; justify-content: flex-start; }
+      .hero-foto-flotante { position: relative; inset: auto; height: 100vw; max-height: 480px; flex: none; }
+      .hero-foto-flotante::before { background: linear-gradient(to bottom, transparent 75%, var(--azul-tinta) 100%); }
+      .hero-foto-flotante img { object-position: 50% 15%; }
+      .hero-main { width: 100%; flex: none; }
+      .hero-content { padding: 8px 24px 40px; }
+    }
   </style>
 </head>
 <body>
