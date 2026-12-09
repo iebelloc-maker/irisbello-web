@@ -1155,6 +1155,22 @@
       .enfoque-box { padding: 28px 20px; }
       .enfoque-cierre p { font-size: 1.25rem; }
     }
+    .enfoque-promesa { margin: 32px 0 0; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.12); font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #fff; }
+    .enfoque-promesa em { font-style: italic; color: #D9A0A8; }
+    .enfoque-terapia { display: grid; grid-template-columns: 1.3fr 1fr; grid-template-areas: "texto lista" "boton lista"; column-gap: 48px; text-align: left; padding: 36px 40px; align-items: center; }
+    .et-texto { grid-area: texto; } .et-lista { grid-area: lista; } .et-boton { grid-area: boton; justify-self: start; }
+    .enfoque-terapia h3 { font-size: 1.3rem; color: #fff; margin-bottom: 12px; }
+    .enfoque-terapia .et-texto p { font-family: 'Jost', sans-serif; font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.8); margin: 0 0 24px; }
+    .et-lista { list-style: none; margin: 0; border-left: 1px solid rgba(196,150,58,0.5); padding-left: 32px; }
+    .et-lista li { font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.8); padding-left: 18px; position: relative; margin-bottom: 6px; }
+    .et-lista li::before { content: ''; position: absolute; left: 0; top: 0.8em; width: 8px; height: 1px; background: #C4963A; }
+    @media (max-width: 900px) {
+      .enfoque-promesa { font-size: 1.25rem; }
+      .enfoque-terapia { grid-template-columns: 1fr; grid-template-areas: "texto" "lista" "boton"; padding: 28px 20px; }
+      .enfoque-terapia .et-texto p { margin-bottom: 20px; }
+      .enfoque-terapia .et-boton { justify-self: stretch; padding: 16px 12px; font-size: 12px; letter-spacing: 0.08em; margin-top: 24px; white-space: nowrap; }
+      .et-lista { border-left: none; padding-left: 0; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 20px; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -1418,10 +1434,10 @@
     <p style="margin-top:1.5rem;"><a href="terapia.html" class="btn-secondary">Conocer la terapia individual</a></p>
   </section>
 
-  <!-- Enfoque clínico -->
-  <section class="enfoque">
+  <!-- Cómo trabajo (enfoque + terapia individual en una sola sección) -->
+  <section class="enfoque" id="como-trabajo">
     <div class="enfoque-inner">
-      <span class="section-label">Enfoque clínico</span>
+      <span class="section-label">Cómo trabajo</span>
       <h2>Entender lo que te pasa abre la puerta.<br><em>Elegir qué hacer con ello es el objetivo.</em></h2>
       <p class="enfoque-intro">En terapia miramos con calma qué hay detrás de lo que sientes y qué lo mantiene, para que en esos momentos que siempre acaban igual no respondas con el mismo silencio, el mismo enfado o la misma emoción de siempre.</p>
       <div class="enfoque-box">
@@ -1433,38 +1449,26 @@
           </div>
           <div class="enfoque-item">
             <h3>Criterio clínico</h3>
-            <p>Antes de intervenir, entendemos qué hay detrás de lo que te pasa.</p>
+            <p>Cada proceso se adapta a ti: no aplico la misma receta a todas las personas.</p>
           </div>
           <div class="enfoque-item">
             <h3>Humanidad</h3>
             <p>Un espacio de confianza donde puedes hablar con honestidad, a tu ritmo.</p>
           </div>
         </div>
+        <p class="enfoque-promesa">Para que puedas <em>vivir con más paz y estabilidad.</em></p>
       </div>
-      <div class="enfoque-cierre">
-        <p>No se trata solo de entender tu historia.<br>Se trata de que puedas <em>vivir con más paz y estabilidad.</em></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Servicios -->
-  <section id="servicios">
-    <span class="section-label">Mis servicios</span>
-    <h2>Cómo trabajo</h2>
-    <div class="servicios-grid" style="grid-template-columns:1fr;">
-      <div class="servicio-card">
-        <h3>Terapia Individual</h3>
-        <div class="servicio-cuerpo">
-          <p><strong class="servicio-lead">Sesiones individuales para adultos, en consulta o por videollamada.</strong></p>
+      <div class="enfoque-cierre enfoque-terapia">
+        <div class="et-texto">
+          <h3>Terapia individual</h3>
           <p>Empezamos por conocerte: qué te trae, desde cuándo y qué has intentado ya. A partir de ahí trabajamos en lo que más te pesa y con un rumbo claro.</p>
-          <ul class="servicio-lista">
-            <li>Atención individual.</li>
-            <li>Sesiones de 50 minutos.</li>
-            <li>Frecuencia semanal o quincenal, según el caso.</li>
-            <li>Presencial en Santo Domingo u online, también si vives fuera del país.</li>
-          </ul>
         </div>
-        <a href="terapia.html" class="servicio-link">Conocer terapia individual →</a>
+        <ul class="et-lista">
+          <li>Sesiones de 50 minutos.</li>
+          <li>Frecuencia semanal o quincenal, según el caso.</li>
+          <li>Presencial en Santo Domingo u online, también si vives fuera del país.</li>
+        </ul>
+        <a href="terapia.html" class="btn-primary et-boton">Conocer terapia individual →</a>
       </div>
     </div>
   </section>
