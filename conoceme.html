@@ -669,6 +669,19 @@
       display: block;
     }
 
+    .credencial-grupo {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ambar-dorado);
+      margin: 2rem 0 0.4rem;
+    }
+    .credencial-grupo-1 { margin-top: 0; }
+    .credencial-det { font-size: 0.85rem; font-style: italic; }
+    .credencial-grupo + .credencial-item { border-top: 1px solid rgba(20, 44, 75,0.07); }
+
     /* ── Seguros ──────────────────────────────────────────── */
     .seguros {
       padding: 4rem 4rem;
@@ -996,48 +1009,97 @@
       </div>
 
       <div class="credenciales reveal" style="transition-delay:0.1s;">
+        <span class="credencial-grupo credencial-grupo-1">Formación académica</span>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
-            <span class="credencial-texto">Doctora en Psicología Clínica, Forense y de la Salud</span>
+            <span class="credencial-texto">Doctorado en Psicología Clínica, Forense y de la Salud</span>
             <span class="credencial-sub">Universidad Complutense de Madrid</span>
+            <span class="credencial-sub credencial-det">Sobresaliente Cum Laude</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
-            <span class="credencial-texto">Máster Universitario en Psicoterapia · Terapias de Tercera Generación</span>
-            <span class="credencial-sub">Universidad Internacional de La Rioja</span>
+            <span class="credencial-texto">Máster Universitario en Psicoterapia: Terapias de Tercera Generación</span>
+            <span class="credencial-sub">Universidad Internacional de La Rioja – UNIR</span>
+            <span class="credencial-sub credencial-det">Terapia Dialéctico-Conductual (DBT), Terapia Basada en la Mentalización (MBT), Terapia de Aceptación y Compromiso (ACT), Terapia Cognitivo-Analítica (TCA), Desensibilización y Reprocesamiento por Movimientos Oculares (EMDR) y Mindfulness (Atención Plena)</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Máster en Psicología Clínica, Legal y Forense</span>
-            <span class="credencial-sub">Universidad Complutense de Madrid</span>
-          </div>
-        </div>
-        <div class="credencial-item">
-          <div class="credencial-punto"></div>
-          <div>
-            <span class="credencial-texto">Certificación en Terapia Basada en la Mentalización (MBT)</span>
-            <span class="credencial-sub">Anna Freud Centre · Londres</span>
+            <span class="credencial-sub">Universidad Complutense de Madrid – UCM</span>
+            <span class="credencial-sub credencial-det">Prácticas en Cárcel de Navalcarnero, Juzgado de VG No. 5, Clínica Médico Forense y Unidad de Peritajes UCM.</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Experta en Psicoterapia Breve: Intervención informada en Trauma y Apego</span>
-            <span class="credencial-sub">Sociedad Española de Medicina Psicosomática y Psicoterapia (SEMPyP)</span>
+            <span class="credencial-sub">SEMPyP · Universidad San Jorge</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Licenciada en Psicología Clínica</span>
-            <span class="credencial-sub">Universidad Nacional Pedro Henríquez Ureña</span>
+            <span class="credencial-sub">Universidad Nacional Pedro Henríquez Ureña – UNPHU</span>
+            <span class="credencial-sub credencial-det">Magna Cum Laude</span>
           </div>
         </div>
+        <span class="credencial-grupo">Cursos y entrenamientos</span>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Mentalizing and Mentalization Based Treatment with Adults (MBT Adult)</span>
+            <span class="credencial-sub">Anna Freud Centre</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Programa Universitario Avanzado en Apego y Psicología Perinatal</span>
+            <span class="credencial-sub">UNIR</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Positive Psychology</span>
+            <span class="credencial-sub">UNC</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Taller Mindfulness: aplicaciones clínicas</span>
+            <span class="credencial-sub">SEMPyP</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Los vínculos afectivos y el desarrollo infantil</span>
+            <span class="credencial-sub">SEMPyP</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Seminario: Psicoterapia basada en la Mentalización</span>
+            <span class="credencial-sub">SEMPyP</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Seminario: Psicofarmacología clínica – uso racional de los psicofármacos</span>
+            <span class="credencial-sub">SEMPyP</span>
+          </div>
+        </div>
+        <span class="credencial-grupo">Docencia e investigación</span>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
