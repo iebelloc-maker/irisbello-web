@@ -123,7 +123,7 @@
           {
             "@type": "EducationalOccupationalCredential",
             "credentialCategory": "master degree",
-            "name": "Master Universitario en Psicoterapia - Terapias de Tercera Generacion",
+            "name": "Master en Psicoterapia - Terapias de Tercera Generacion",
             "recognizedBy": {
               "@type": "CollegeOrUniversity",
               "name": "Universidad Internacional de La Rioja"
@@ -141,7 +141,7 @@
           {
             "@type": "EducationalOccupationalCredential",
             "credentialCategory": "certification",
-            "name": "Certificacion en Terapia Basada en la Mentalizacion (MBT)",
+            "name": "Mentalizing and Mentalization Based Treatment with Adults (MBT Adult)",
             "recognizedBy": {
               "@type": "Organization",
               "name": "Anna Freud Centre"
@@ -669,6 +669,20 @@
       display: block;
     }
 
+    .credencial-grupo {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ambar-dorado);
+      margin: 2rem 0 0.4rem;
+    }
+    .credencial-grupo-1 { margin-top: 0; }
+    .credencial-det { font-size: 0.85rem; font-style: italic; }
+    .credencial-nota { font-size: 0.88rem; font-style: italic; color: var(--texto-medio); margin: 0.9rem 0 0; line-height: 1.6; }
+    .credencial-grupo + .credencial-item { border-top: 1px solid rgba(20, 44, 75,0.07); }
+
     /* ── Seguros ──────────────────────────────────────────── */
     .seguros {
       padding: 4rem 4rem;
@@ -816,6 +830,29 @@
       .cierre { padding: 5rem 2rem; }
     }
 
+      /* ── Tamaños homogéneos + diseño de Formación ───────────── */
+    .hero-bio, .paraquien p, .formacion-left p, .cierre p { font-size: 17px; }
+    .paraquien .paraquien-quote p { font-size: 1.15rem; }
+    .hero-tag { font-size: 13px; }
+    .formacion { background: #F5F6F8; }
+    @media (min-width: 900px) {
+      .formacion-left { position: sticky; top: 120px; }
+    }
+    .credenciales { gap: 0; }
+    .credencial-grupo {
+      display: flex; align-items: center; gap: 0.8rem;
+      font-size: 13px; letter-spacing: 0.2em; margin: 2.6rem 0 0.6rem;
+    }
+    .credencial-grupo::after { content: ""; flex: 1; height: 1px; background: rgba(196,150,58,0.35); }
+    .credencial-grupo-1 { margin-top: 0.4rem; }
+    .credencial-grupo + .credencial-item { border-top: none; }
+    .credencial-item { padding: 0.85rem 0; grid-template-columns: 18px 1fr; gap: 0.6rem; border-bottom: 1px solid rgba(20,44,75,0.06); }
+    .credencial-item:last-of-type { border-bottom: none; }
+    .credencial-punto { width: 5px; height: 5px; margin-top: 10px; }
+    .credencial-texto { font-size: 17px; color: var(--azul-tinta); display: block; }
+    .credencial-sub, .credencial-nota, .credencial-nota a { font-size: 15px; }
+    .credencial-det { font-size: 15px; font-style: italic; color: var(--texto-suave, #6b7280); }
+    .credencial-nota { margin: 0.6rem 0 0 1.6rem; }
   </style>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -996,48 +1033,69 @@
       </div>
 
       <div class="credenciales reveal" style="transition-delay:0.1s;">
+        <span class="credencial-grupo credencial-grupo-1">Formación académica</span>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
-            <span class="credencial-texto">Doctora en Psicología Clínica, Forense y de la Salud</span>
+            <span class="credencial-texto">Doctorado en Psicología Clínica, Forense y de la Salud</span>
             <span class="credencial-sub">Universidad Complutense de Madrid</span>
+            <span class="credencial-sub credencial-det">Sobresaliente Cum Laude</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
-            <span class="credencial-texto">Máster Universitario en Psicoterapia · Terapias de Tercera Generación</span>
-            <span class="credencial-sub">Universidad Internacional de La Rioja</span>
+            <span class="credencial-texto">Máster en Psicoterapia: Terapias de Tercera Generación</span>
+            <span class="credencial-sub">Universidad Internacional de La Rioja – UNIR</span>
+            <span class="credencial-sub credencial-det">Terapia Dialéctico-Conductual (DBT), Terapia Basada en la Mentalización (MBT), Terapia de Aceptación y Compromiso (ACT), Terapia Cognitivo-Analítica (TCA), Desensibilización y Reprocesamiento por Movimientos Oculares (EMDR) y Mindfulness (Atención Plena)</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Máster en Psicología Clínica, Legal y Forense</span>
-            <span class="credencial-sub">Universidad Complutense de Madrid</span>
-          </div>
-        </div>
-        <div class="credencial-item">
-          <div class="credencial-punto"></div>
-          <div>
-            <span class="credencial-texto">Certificación en Terapia Basada en la Mentalización (MBT)</span>
-            <span class="credencial-sub">Anna Freud Centre · Londres</span>
+            <span class="credencial-sub">Universidad Complutense de Madrid – UCM</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Experta en Psicoterapia Breve: Intervención informada en Trauma y Apego</span>
-            <span class="credencial-sub">Sociedad Española de Medicina Psicosomática y Psicoterapia (SEMPyP)</span>
+            <span class="credencial-sub">SEMPyP · Universidad San Jorge</span>
           </div>
         </div>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
             <span class="credencial-texto">Licenciada en Psicología Clínica</span>
-            <span class="credencial-sub">Universidad Nacional Pedro Henríquez Ureña</span>
+            <span class="credencial-sub">Universidad Nacional Pedro Henríquez Ureña – UNPHU</span>
+            <span class="credencial-sub credencial-det">Magna Cum Laude</span>
           </div>
         </div>
+        <span class="credencial-grupo">Cursos y entrenamientos</span>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Mentalizing and Mentalization Based Treatment with Adults (MBT Adult)</span>
+            <span class="credencial-sub">Anna Freud Centre</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Programa Universitario Avanzado en Apego y Psicología Perinatal</span>
+            <span class="credencial-sub">UNIR</span>
+          </div>
+        </div>
+        <div class="credencial-item">
+          <div class="credencial-punto"></div>
+          <div>
+            <span class="credencial-texto">Seminario: Psicofarmacología clínica – uso racional de los psicofármacos</span>
+            <span class="credencial-sub">SEMPyP</span>
+          </div>
+        </div>
+        <p class="credencial-nota">Puedes ver mi formación completa en <a href="https://www.linkedin.com/in/drairisbello" target="_blank" rel="noopener" style="color: var(--ambar-dorado); text-decoration: none; border-bottom: 1px solid rgba(196,150,58,0.3);">LinkedIn</a>.</p>
+        <span class="credencial-grupo">Docencia e investigación</span>
         <div class="credencial-item">
           <div class="credencial-punto"></div>
           <div>
