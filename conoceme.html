@@ -830,6 +830,29 @@
       .cierre { padding: 5rem 2rem; }
     }
 
+      /* ── Tamaños homogéneos + diseño de Formación ───────────── */
+    .hero-bio, .paraquien p, .formacion-left p, .cierre p { font-size: 17px; }
+    .paraquien .paraquien-quote p { font-size: 1.15rem; }
+    .hero-tag { font-size: 13px; }
+    .formacion { background: #F5F6F8; }
+    @media (min-width: 900px) {
+      .formacion-left { position: sticky; top: 120px; }
+    }
+    .credenciales { gap: 0; }
+    .credencial-grupo {
+      display: flex; align-items: center; gap: 0.8rem;
+      font-size: 13px; letter-spacing: 0.2em; margin: 2.6rem 0 0.6rem;
+    }
+    .credencial-grupo::after { content: ""; flex: 1; height: 1px; background: rgba(196,150,58,0.35); }
+    .credencial-grupo-1 { margin-top: 0.4rem; }
+    .credencial-grupo + .credencial-item { border-top: none; }
+    .credencial-item { padding: 0.85rem 0; grid-template-columns: 18px 1fr; gap: 0.6rem; border-bottom: 1px solid rgba(20,44,75,0.06); }
+    .credencial-item:last-of-type { border-bottom: none; }
+    .credencial-punto { width: 5px; height: 5px; margin-top: 10px; }
+    .credencial-texto { font-size: 17px; color: var(--azul-tinta); display: block; }
+    .credencial-sub, .credencial-nota, .credencial-nota a { font-size: 15px; }
+    .credencial-det { font-size: 15px; font-style: italic; color: var(--texto-suave, #6b7280); }
+    .credencial-nota { margin: 0.6rem 0 0 1.6rem; }
   </style>
   <script>
     window.dataLayer = window.dataLayer || [];
