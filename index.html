@@ -1133,6 +1133,28 @@
 
     /* ── Hero: altura según contenido (evita recortar credenciales) ── */
     .hero.hero-fullvh { height: auto !important; min-height: calc(100vh - 80px); }
+      /* ── Enfoque clínico: centrado, en azul ── */
+    .enfoque { background: #142C4B; text-align: center; }
+    .enfoque-inner { max-width: 1000px; margin: 0 auto; }
+    .enfoque h2 { color: #fff; }
+    .enfoque h2 em { font-style: italic; color: #D9A0A8; }
+    .enfoque-intro { color: rgba(255,255,255,0.82); font-size: 17px; line-height: 1.75; max-width: 720px; margin: 0 auto; }
+    .enfoque-box { margin-top: 48px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-bottom: none; border-radius: 6px 6px 0 0; padding: 36px 32px; }
+    .enfoque-sub { font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #C4963A; margin: 0 0 24px; }
+    .enfoque-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .enfoque-item { padding: 0 24px; border-left: 1px solid rgba(255,255,255,0.15); }
+    .enfoque-item:first-child { border-left: none; }
+    .enfoque-item h3 { font-size: 1.25rem; color: #fff; margin-bottom: 10px; }
+    .enfoque-item p { font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.75); margin: 0; }
+    .enfoque-cierre { background: #0E1F36; border: 1px solid rgba(255,255,255,0.12); border-top: none; border-radius: 0 0 6px 6px; padding: 28px 32px; }
+    .enfoque-cierre p { margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #fff; }
+    .enfoque-cierre em { font-style: italic; color: #D9A0A8; }
+    @media (max-width: 900px) {
+      .enfoque-grid { grid-template-columns: 1fr; gap: 24px; }
+      .enfoque-item { border-left: none; padding: 0; }
+      .enfoque-box { padding: 28px 20px; }
+      .enfoque-cierre p { font-size: 1.25rem; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -1397,26 +1419,32 @@
   </section>
 
   <!-- Enfoque clínico -->
-  <section>
-    <span class="section-label">Enfoque clínico</span>
-    <h2>Entender lo que te pasa abre la puerta.<br>Elegir qué hacer con ello es el objetivo.</h2>
-    <p class="section-intro">En terapia miramos con calma qué hay detrás de lo que sientes y qué lo mantiene, para que en esos momentos que siempre acaban igual no respondas con el mismo silencio, el mismo enfado o la misma emoción de siempre.</p>
-    <p class="section-intro" style="margin-bottom:28px;">Mi trabajo integra tres elementos:</p>
-    <div class="servicios-grid">
-      <div class="servicio-card">
-        <h3>Evidencia científica</h3>
-        <p>Formación en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres y enfoques respaldados por la investigación.</p>
+  <section class="enfoque">
+    <div class="enfoque-inner">
+      <span class="section-label">Enfoque clínico</span>
+      <h2>Entender lo que te pasa abre la puerta.<br><em>Elegir qué hacer con ello es el objetivo.</em></h2>
+      <p class="enfoque-intro">En terapia miramos con calma qué hay detrás de lo que sientes y qué lo mantiene, para que en esos momentos que siempre acaban igual no respondas con el mismo silencio, el mismo enfado o la misma emoción de siempre.</p>
+      <div class="enfoque-box">
+        <p class="enfoque-sub">Mi trabajo integra tres elementos</p>
+        <div class="enfoque-grid">
+          <div class="enfoque-item">
+            <h3>Evidencia científica</h3>
+            <p>Formación en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres y enfoques respaldados por la investigación.</p>
+          </div>
+          <div class="enfoque-item">
+            <h3>Criterio clínico</h3>
+            <p>Antes de intervenir, entendemos qué hay detrás de lo que te pasa.</p>
+          </div>
+          <div class="enfoque-item">
+            <h3>Humanidad</h3>
+            <p>Un espacio de confianza donde puedes hablar con honestidad, a tu ritmo.</p>
+          </div>
+        </div>
       </div>
-      <div class="servicio-card">
-        <h3>Criterio clínico</h3>
-        <p>Antes de intervenir, entendemos qué hay detrás de lo que te pasa.</p>
-      </div>
-      <div class="servicio-card">
-        <h3>Humanidad</h3>
-        <p>Un espacio de confianza donde puedes hablar con honestidad, a tu ritmo.</p>
+      <div class="enfoque-cierre">
+        <p>No se trata solo de entender tu historia.<br>Se trata de que puedas <em>vivir con más paz y estabilidad.</em></p>
       </div>
     </div>
-    <p style="margin-top:2.5rem;font-size:17px;line-height:1.7;color:#142C4B;font-weight:400;">No se trata solo de entender tu historia. Se trata de que puedas vivir con más libertad.</p>
   </section>
 
   <!-- Servicios -->
@@ -1427,8 +1455,8 @@
       <div class="servicio-card">
         <h3>Terapia Individual</h3>
         <div class="servicio-cuerpo">
-          <p><strong class="servicio-lead">No trabajo con síntomas sueltos. Trabajo con lo que los organiza.</strong></p>
-          <p>Para adultos que funcionan por fuera y repiten lo mismo por dentro: en sus relaciones, en el trabajo, consigo. Primero entendemos qué lo sostiene. Después trabajamos sobre eso.</p>
+          <p><strong class="servicio-lead">Sesiones individuales para adultos, en consulta o por videollamada.</strong></p>
+          <p>Empezamos por conocerte: qué te trae, desde cuándo y qué has intentado ya. A partir de ahí trabajamos en lo que más te pesa y con un rumbo claro.</p>
           <ul class="servicio-lista">
             <li>Atención individual.</li>
             <li>Sesiones de 50 minutos.</li>
