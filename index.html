@@ -1134,31 +1134,24 @@
     /* ── Hero: altura según contenido (evita recortar credenciales) ── */
     .hero.hero-fullvh { height: auto !important; min-height: calc(100vh - 80px); }
       /* ── Enfoque clínico: centrado, en azul ── */
-    .enfoque { background: #142C4B; text-align: center; }
+    /* Cómo trabajo: fondo gris claro a todo el ancho, tarjetas blancas */
+    .enfoque { background: #F5F6F8; box-shadow: 0 0 0 100vmax #F5F6F8; clip-path: inset(0 -100vmax); text-align: center; }
     .enfoque-inner { max-width: 1000px; margin: 0 auto; }
-    .enfoque h2 { color: #fff; }
-    .enfoque h2 em { font-style: italic; color: #D9A0A8; }
-    .enfoque-intro { color: rgba(255,255,255,0.82); font-size: 17px; line-height: 1.75; max-width: 720px; margin: 0 auto; }
-    .enfoque-box { margin-top: 48px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-bottom: none; border-radius: 6px 6px 0 0; padding: 36px 32px; }
+    .enfoque h2 { color: #142C4B; }
+    .enfoque h2 em { font-style: italic; color: #B5707A; }
+    .enfoque-intro { color: #4a5568; font-size: 17px; line-height: 1.75; max-width: 720px; margin: 0 auto; }
+    .enfoque-box { margin-top: 56px; }
     .enfoque-sub { font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #C4963A; margin: 0 0 24px; }
-    .enfoque-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
-    .enfoque-item { padding: 0 24px; border-left: 1px solid rgba(255,255,255,0.15); }
-    .enfoque-item:first-child { border-left: none; }
-    .enfoque-item h3 { font-size: 1.25rem; color: #fff; margin-bottom: 10px; }
-    .enfoque-item p { font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.75); margin: 0; }
-    .enfoque-cierre { background: #0E1F36; border: 1px solid rgba(255,255,255,0.12); border-top: none; border-radius: 0 0 6px 6px; padding: 28px 32px; }
-    .enfoque-cierre p { margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #fff; }
-    .enfoque-cierre em { font-style: italic; color: #D9A0A8; }
+    .enfoque-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .enfoque-item { background: #fff; border-top: 2px solid #C4963A; border-radius: 2px; padding: 28px 24px; }
+    .enfoque-item h3 { font-size: 1.25rem; color: #142C4B; margin-bottom: 10px; }
+    .enfoque-item p { font-size: 16px; line-height: 1.7; color: #4a5568; margin: 0; }
+    .enfoque-promesa { margin: 40px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #142C4B; }
+    .enfoque-promesa em { font-style: italic; color: #B5707A; }
+    .enfoque-accion { margin-top: 32px; text-align: center; }
     @media (max-width: 900px) {
-      .enfoque-grid { grid-template-columns: 1fr; gap: 24px; }
-      .enfoque-item { border-left: none; padding: 0; }
-      .enfoque-box { padding: 28px 20px; }
-      .enfoque-cierre p { font-size: 1.25rem; }
-    }
-    .enfoque-promesa { margin: 32px 0 0; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.12); font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #fff; }
-    .enfoque-accion { margin-top: 40px; text-align: center; }
-    .enfoque-promesa em { font-style: italic; color: #D9A0A8; }
-    @media (max-width: 900px) {
+      .enfoque-grid { grid-template-columns: 1fr; gap: 16px; }
+      .enfoque-box { margin-top: 40px; }
       .enfoque-promesa { font-size: 1.25rem; }
     }
   </style>
@@ -1448,7 +1441,7 @@
         </div>
         <p class="enfoque-promesa">Para que puedas <em>vivir con más paz y estabilidad.</em></p>
       </div>
-      <div class="enfoque-accion"><a href="terapia.html" class="btn-primary">Conocer terapia individual →</a></div>
+      <div class="enfoque-accion"><a href="terapia.html" class="btn-primary">Conocer más →</a></div>
     </div>
   </section>
 
