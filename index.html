@@ -1178,6 +1178,18 @@
       .hero-content { padding: 8px 24px 40px; }
     }
   </style>
+  <style id="mejora-5">
+    /* MEJORA 5 (B) · Inicio: lista en dos columnas y la frase en una franja azul debajo */
+    .ocurre-layout { grid-template-columns: 1fr; }
+    .ocurre-acordeon { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .ocurre-cierre { padding: 36px 48px; }
+    .ocurre-cierre p { font-size: clamp(20px, 2vw, 24px); }
+    @media (max-width: 768px) {
+      .ocurre-acordeon { grid-template-columns: 1fr; gap: 1px; }
+      .ocurre-cierre { padding: 32px 24px; }
+    }
+
+  </style>
 </head>
 <body>
 
