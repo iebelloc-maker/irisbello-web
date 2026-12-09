@@ -139,8 +139,8 @@
 
     :root {
       --azul-tinta:   #142C4B;
-      --rosa-antiguo: #463B70;
-      --ambar-dorado: #FF9900;
+      --rosa-antiguo: #B5707A;
+      --ambar-dorado: #C4963A;
       --blanco:       #FFFFFF;
       --medianoche:   #0B1A2E;
       --azul-suave:   #1F3B60;
@@ -150,8 +150,8 @@
       --texto-medio:  #4a5568;
       --texto-suave:  #4e5e6e;
       --texto-claro:  rgba(201, 205, 212, 0.75);
-      --rosa-clara:   #6E62A3;
-      --rosa-suave:   #ECEAF4;
+      --rosa-clara:   #cc8890;
+      --rosa-suave:   #f5eaeb;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -177,7 +177,7 @@
       padding: 0.75rem 4rem;
       display: flex; justify-content: space-between; align-items: center;
       background: var(--blanco);
-      border-bottom: 1px solid rgba(255, 153, 0, 0.2);
+      border-bottom: 1px solid rgba(196, 150, 58, 0.2);
     }
 
     .nav-logo {
@@ -220,7 +220,7 @@
     .nav-has-dropdown.open .nav-dropdown { visibility: visible; opacity: 1; pointer-events: auto; }
 
     .nav-dropdown-inner {
-      background: var(--blanco); border: 1px solid rgba(255, 153, 0, 0.18);
+      background: var(--blanco); border: 1px solid rgba(196, 150, 58, 0.18);
       min-width: 220px; list-style: none;
       box-shadow: 0 12px 40px rgba(20, 44, 75, 0.12);
     }
@@ -324,7 +324,7 @@
     /* ═══════════════════════════════════════════════════════
        FOOTER — NO MODIFICAR
     ════════════════════════════════════════════════════════ */
-    footer { background: var(--azul-tinta); padding: 5rem 4rem 3rem; border-top: 1px solid rgba(255, 153, 0,0.15); }
+    footer { background: var(--azul-tinta); padding: 5rem 4rem 3rem; border-top: 1px solid rgba(196,150,58,0.15); }
 
     .footer-grid {
       max-width: 1100px; margin: 0 auto;
@@ -334,7 +334,7 @@
     }
 
     .footer-brand .logo-name { font-family: 'DM Serif Display', serif; font-size: 1.1rem; color: var(--blanco); line-height: 1.3; }
-    .footer-brand .logo-title { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: #FF9900; margin-top: 4px; display: block; }
+    .footer-brand .logo-title { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rosa-antiguo); margin-top: 4px; display: block; }
     .footer-brand p { margin-top: 1.2rem; font-size: 0.85rem; color: rgba(201,205,212,0.75); line-height: 1.7; max-width: 260px; }
 
     .footer-social { display: flex; gap: 1rem; margin-top: 1.5rem; }
@@ -424,14 +424,14 @@
       content: 'FAQ';
       position: absolute; bottom: -3rem; right: -1rem;
       font-family: 'DM Serif Display', serif; font-size: 18rem;
-      font-style: italic; color: rgba(255, 153, 0,0.04);
+      font-style: italic; color: rgba(196,150,58,0.04);
       pointer-events: none; line-height: 1; white-space: nowrap;
     }
 
     .hero::after {
       content: '';
       position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
     }
 
     .hero-inner { max-width: 640px; margin: 0 auto; position: relative; z-index: 1; }
@@ -442,7 +442,7 @@
       opacity: 0; animation: fadeUp 0.9s ease forwards 0.25s;
     }
 
-    .hero h1 em { font-style: italic; color: #FF9900; }
+    .hero h1 em { font-style: italic; color: var(--rosa-antiguo); }
 
     .hero p {
       font-size: 1rem; color: rgba(201,205,212,0.82); line-height: 1.85;
@@ -459,7 +459,7 @@
     .preguntas::before {
       content: '';
       position: absolute; top: 0; left: 4rem; right: 4rem; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.35), transparent);
     }
 
     .preguntas-inner { max-width: 780px; margin: 0 auto; }
@@ -551,7 +551,7 @@
     .cta-final::before {
       content: '';
       position: absolute; top: 0; left: 0; right: 0; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
     }
 
     .cta-final-inner { max-width: 580px; margin: 0 auto; position: relative; z-index: 1; }
@@ -561,7 +561,7 @@
       line-height: 1.2; margin-bottom: 1rem;
     }
 
-    .cta-final h2 em { font-style: italic; color: #FF9900; }
+    .cta-final h2 em { font-style: italic; color: var(--rosa-antiguo); }
 
     .cta-final p {
       font-size: 1rem; color: rgba(201,205,212,0.82);
