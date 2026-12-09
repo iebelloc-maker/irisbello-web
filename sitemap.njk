@@ -1,0 +1,26 @@
+---
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+paginas:
+  - ""
+  - terapia
+  - conoceme
+  - u-verse
+  - test-apego
+  - espejo-del-camerino
+  - recursos
+  - blog
+  - faq
+  - contacto
+  - colaboraciones
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Se genera solo al publicar. Los artículos del blog se añaden automáticamente. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in paginas %}
+  <url><loc>https://irisbello.com/{{ p }}</loc></url>
+{%- endfor %}
+{%- for post in collections.posts | reverse %}
+  <url><loc>https://irisbello.com/blog/{{ post.fileSlug }}/</loc><lastmod>{{ post.date.toISOString().slice(0, 10) }}</lastmod></url>
+{%- endfor %}
+</urlset>
