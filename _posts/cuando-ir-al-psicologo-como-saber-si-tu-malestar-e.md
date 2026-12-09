@@ -4,7 +4,7 @@ date: 2026-04-13T10:00:00
 tema: malestar
 extracto: Si te preguntas cuándo ir al psicólogo, esta es la respuesta honesta. No hace falta estar en crisis ni tenerlo todo claro para empezar.
 keywords: cuando ir al psicólogo, psicologa clinica Santo Domingo, malestar emocional, psicoterapia Republica Dominicana, salud mental Santo Domingo, atencion psicologica
-imagen: /images/blog/mujer-malestar-consulta-psicologica-santo-domingo.png
+imagen: /images/blog/mujer-malestar-consulta-psicologica-santo-domingo.jpg
 ---
 
 Una de las preguntas que más escucho antes de que alguien tome la decisión de venir a terapia no es qué me está pasando. Es si lo que me pasa es lo suficientemente malo. 
