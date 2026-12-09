@@ -28,3 +28,6 @@
 .btn-secondary:hover, .servicio-link:hover, .btn-outline:hover, .espejo-siguiente a:hover {
   background: #142C4B !important; color: #fff !important; border-color: #142C4B !important;
 }
+
+/* MEJORA 9 · Sin palabras gigantes de fondo ("Terapia", "FAQ", "Contacto"...) */
+.hero::before, .cierre::before { content: none !important; display: none !important; }
