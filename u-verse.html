@@ -387,6 +387,22 @@
 
   .section:last-child { border-bottom: none; }
 
+  /* FONDOS ALTERNADOS: cada sección es una franja de borde a borde,
+     intercalando blanco y azulito (#F5F6F8). */
+  .section.banda-blanca,
+  .section.banda-azul {
+    border-bottom: none;
+    clip-path: inset(0 -100vmax);
+  }
+  .section.banda-blanca {
+    background: #FFFFFF;
+    box-shadow: 0 0 0 100vmax #FFFFFF;
+  }
+  .section.banda-azul {
+    background: #F5F6F8;
+    box-shadow: 0 0 0 100vmax #F5F6F8;
+  }
+
   /* SELLO PRIMERA EDICIÓN SOLD OUT */
   .sello-soldout {
     position: absolute;
@@ -1598,7 +1614,7 @@
 </div>
 
 </div>
-</div><div class="section" style="padding:5rem 0;">
+</div><div class="section banda-azul" style="padding:5rem 0;">
 <div class="quien-facilita-grid" style="display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:start;max-width:1000px;margin:0 auto;">
 
 <div>
@@ -1638,7 +1654,7 @@
 </div>
 
 </div>
-</div><div class="section">
+</div><div class="section banda-blanca">
 <div style="padding:0 2rem;">
 <div style="text-align:center;max-width:780px;margin:0 auto;">
 <span class="label">Puede verse así</span>
@@ -1685,12 +1701,12 @@
 
 </div>
 </div>
-</div><div class="section">
+</div><div class="section banda-azul">
 <div style="max-width:680px;margin:2rem auto;padding-left:2rem;border-left:2px solid #C4963A;">
 <p style="font-family:'DM Serif Display',Georgia,serif;font-size:32px;line-height:1.3;color:#142C4B;font-style:italic;margin:0 0 1.25rem 0;font-weight:400;">Y quizás lo más <span style="color:#C4963A;">agotador</span> no es que pase.</p>
 <p style="font-family:'Jost',sans-serif;font-size:18px;line-height:1.7;color:#2B3447;margin:0;font-weight:400;">Es que pasa. Y pasa. Y vuelve a pasar. Aunque ya no quieres. Aunque puede que ya medio lo entendieras. Aunque esa vez querías que fuera diferente.</p>
 </div>
-</div><div class="section" style="padding:5rem 0;">
+</div><div class="section banda-blanca" style="padding:5rem 0;">
 
 <div style="max-width:820px;margin:0 auto;padding:0 1.5rem;text-align:center;">
 <p style="font-size:13px;color:#B5707A;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;margin:0 0 2rem;">Primera edición </p>
@@ -1779,7 +1795,7 @@
 </div>
 </div>
 
-</div><div class="section">
+</div><div class="section banda-azul">
 <span class="label">Qué ocurre dentro</span>
 <h2 class="headline" style="margin-bottom:4rem;">Vienes a <em style="color:#C4963A;font-style:italic;">reconocerte</em>.<br/>No solo a entender.</h2>
 <div style="position:relative;margin:2.5rem 0;">
@@ -1824,7 +1840,7 @@
 </div>
 </div>
 <p class="nota" style="text-align:center;max-width:680px;margin-left:auto;margin-right:auto;"><strong>Lo único que necesitas traer es disposición para mirarte con honestidad.</strong> La estructura hace el resto.</p>
-</div><div class="section">
+</div><div class="section banda-blanca">
 <p style="font-size:14px;color:#B5707A;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;text-align:center;margin-bottom:0.75rem;">Lo que vivieron en la primera edición</p>
 <h2 class="headline" style="text-align:center;margin:0 auto 3.5rem;max-width:680px;">En sus palabras.</h2>
 
@@ -1848,7 +1864,7 @@
 
 </div>
 
-</div><div class="section">
+</div><div class="section banda-azul">
 <span class="label">Lo que cambia cuando sales de U·Verse</span>
 
 <div class="lo-que-cambia-grid" style="display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:start;margin-top:2rem;">
@@ -1899,7 +1915,7 @@
 </div>
 </div>
 
-<div class="section video-clara-section" style="padding-top:3rem;padding-bottom:3rem;">
+<div class="section banda-blanca video-clara-section" style="padding-top:3rem;padding-bottom:3rem;">
 <div class="video-clara-grid" style="display:grid;grid-template-columns:320px 1fr;gap:3.5rem;max-width:900px;margin:0 auto;align-items:center;">
 
 <div>
@@ -1924,7 +1940,7 @@ Tu navegador no soporta el video. <a href="images/alejandra-testimonio.mp4" styl
 </div>
 </div>
 
-<div class="section">
+<div class="section banda-azul">
 
 <div class="estas-mujeres-header" style="display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:start;margin-bottom:3rem;">
 
@@ -1948,7 +1964,7 @@ Tu navegador no soporta el video. <a href="images/alejandra-testimonio.mp4" styl
 <img src="images/AJM00730.jpg" alt="Participantes U·Verse primera edición" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;min-height:216px;"/>
 </div>
 
-</div><div class="section" id="inversion">
+</div><div class="section banda-blanca" id="inversion">
 
 <div style="text-align:center;max-width:780px;margin:0 auto 4rem;">
 <span class="label" style="display:block;margin-bottom:1rem;">Tu inversión</span>
@@ -2034,7 +2050,7 @@ Tu navegador no soporta el video. <a href="images/alejandra-testimonio.mp4" styl
 
 <p style="max-width:780px;margin:2.5rem auto 0;font-family:'Jost',sans-serif;font-size:17px;line-height:1.75;color:#2B3447;">Ese primer paso no es el destino. Es el punto de partida. Porque cuando puedes ver el patrón antes de que actúe, algo cambia. Ya no es automático. Y en ese instante, puedes empezar a elegir distinto. <strong style="color:#142C4B;font-weight:600;">No desde el patrón. Desde lo que realmente va contigo.</strong></p>
 
-</div><div class="section">
+</div><div class="section banda-azul">
 <span class="label">Preguntas frecuentes</span>
 <h2 class="headline">Lo que suelen preguntar<br/>antes de reservar.</h2>
 <details class="faq" open>
