@@ -1190,6 +1190,18 @@
     }
 
   </style>
+  <style id="mejora-7">
+    /* MEJORA 7 (B) · Inicio: tarjeta de Terapia a lo ancho, en dos columnas */
+    @media (min-width: 900px) {
+      #servicios .servicio-card { display: grid; grid-template-columns: 1.3fr 1fr; column-gap: 56px; align-items: start; }
+      #servicios .servicio-card h3 { grid-column: 1 / -1; }
+      #servicios .servicio-cuerpo { display: contents; }
+      #servicios .servicio-cuerpo > p { grid-column: 1; }
+      #servicios .servicio-lista { grid-column: 2; grid-row: 2 / 4; margin-top: 4px; border-left: 1px solid rgba(196,150,58,0.4); padding-left: 32px; }
+      #servicios .servicio-link { grid-column: 1; grid-row: 4; justify-self: start; margin-top: 8px; }
+    }
+
+  </style>
 </head>
 <body>
 
