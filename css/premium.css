@@ -1,0 +1,30 @@
+/* ═══ Mejoras de diseño premium (dic 2026) ═══
+   Cada bloque es una mejora independiente. */
+
+/* MEJORA 3 · Dos estilos de botón: rosa (principal) y borde fino (secundario) */
+.btn-primary, .btn-primary-white, .btn-cta, .btn-wa, .wa-btn, .espejo-cta,
+.btn-hero, .btn-resultado-taller, .articulo-cta-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  background: #B5707A !important; color: #fff !important;
+  border: 1px solid #B5707A !important; border-radius: 2px; box-shadow: none !important;
+  padding: 16px 32px; font-family: 'Jost', sans-serif; font-weight: 500;
+  font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+  transition: background .25s ease, border-color .25s ease, transform .25s ease;
+}
+.btn-primary:hover, .btn-primary-white:hover, .btn-cta:hover, .btn-wa:hover, .wa-btn:hover,
+.espejo-cta:hover, .btn-hero:hover, .btn-resultado-taller:hover, .articulo-cta-btn:hover {
+  background: #9E5E68 !important; border-color: #9E5E68 !important; color: #fff !important; transform: translateY(-1px);
+}
+.btn-primary svg, .wa-btn svg, .btn-wa svg { fill: currentColor; }
+.btn-secondary, .servicio-link, .btn-outline, .espejo-siguiente a {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent !important; color: #142C4B !important;
+  border: 1px solid rgba(20,44,75,.35) !important; border-radius: 2px;
+  padding: 13px 26px !important; font-family: 'Jost', sans-serif; font-weight: 500;
+  font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none !important;
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+.btn-secondary::after, .servicio-link::after, .btn-outline::after, .espejo-siguiente a::after { display: none !important; }
+.btn-secondary:hover, .servicio-link:hover, .btn-outline:hover, .espejo-siguiente a:hover {
+  background: #142C4B !important; color: #fff !important; border-color: #142C4B !important;
+}
