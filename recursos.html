@@ -68,20 +68,20 @@
        VARIABLES OFICIALES — NO MODIFICAR
     ════════════════════════════════════════════════════════ */
     :root {
-      --azul-tinta:   #162435;
-      --rosa-antiguo: #B5707A;
-      --ambar-dorado: #C4963A;
+      --azul-tinta:   #142C4B;
+      --rosa-antiguo: #463B70;
+      --ambar-dorado: #FF9900;
       --blanco:       #FFFFFF;
-      --medianoche:   #0B1520;
-      --azul-suave:   #1e3349;
-      --gris-calido:  #f4f1ee;
-      --crema:        #faf8f5;
-      --texto-oscuro: #1a2530;
+      --medianoche:   #0B1A2E;
+      --azul-suave:   #1F3B60;
+      --gris-calido:  #EDEFF2;
+      --crema:        #F5F6F8;
+      --texto-oscuro: #14233A;
       --texto-medio:  #4a5568;
       --texto-suave:  #4e5e6e;
       --texto-claro:  rgba(201, 205, 212, 0.75);
-      --rosa-clara:   #cc8890;
-      --rosa-suave:   #f5eaeb;
+      --rosa-clara:   #6E62A3;
+      --rosa-suave:   #ECEAF4;
     }
 
     /* ═══════════════════════════════════════════════════════
@@ -118,7 +118,7 @@
       justify-content: space-between;
       align-items: center;
       background: var(--blanco);
-      border-bottom: 1px solid rgba(196, 150, 58, 0.2);
+      border-bottom: 1px solid rgba(255, 153, 0, 0.2);
     }
 
     .nav-logo {
@@ -184,13 +184,13 @@
 
     .nav-dropdown-inner {
       background: var(--blanco);
-      border: 1px solid rgba(196, 150, 58, 0.18);
+      border: 1px solid rgba(255, 153, 0, 0.18);
       min-width: 220px;
       list-style: none;
-      box-shadow: 0 12px 40px rgba(22, 36, 53, 0.12);
+      box-shadow: 0 12px 40px rgba(20, 44, 75, 0.12);
     }
 
-    .nav-dropdown-inner li { border-bottom: 1px solid rgba(22, 36, 53, 0.05); }
+    .nav-dropdown-inner li { border-bottom: 1px solid rgba(20, 44, 75, 0.05); }
     .nav-dropdown-inner li:last-child { border-bottom: none; }
 
     .nav-dropdown-inner li a {
@@ -279,8 +279,8 @@
       flex: 1;
     }
 
-    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(22, 36, 53, 0.07); }
-    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(22, 36, 53, 0.07); }
+    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(20, 44, 75, 0.07); }
+    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(20, 44, 75, 0.07); }
 
     .nav-mobile-menu ul li a {
       display: block;
@@ -303,7 +303,7 @@
     .nav-mobile-sub {
       display: none;
       flex-direction: column;
-      background: rgba(22, 36, 53, 0.03);
+      background: rgba(20, 44, 75, 0.03);
       margin-bottom: 0.5rem;
     }
 
@@ -313,7 +313,7 @@
       padding: 0.9rem 1.2rem !important;
       font-size: 0.88rem !important;
       color: var(--texto-medio) !important;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.05) !important;
+      border-bottom: 1px solid rgba(20, 44, 75, 0.05) !important;
       border-top: none !important;
     }
 
@@ -322,7 +322,7 @@
     .nav-mobile-cta {
       margin-top: 2rem;
       padding-top: 2rem;
-      border-top: 1px solid rgba(22, 36, 53, 0.07);
+      border-top: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-cta a {
@@ -348,7 +348,7 @@
     footer {
       background: var(--azul-tinta);
       padding: 5rem 4rem 3rem;
-      border-top: 1px solid rgba(196, 150, 58, 0.15);
+      border-top: 1px solid rgba(255, 153, 0, 0.15);
     }
 
     .footer-grid {
@@ -373,7 +373,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--rosa-antiguo);
+      color: #FF9900;
       margin-top: 4px;
       display: block;
     }
@@ -544,7 +544,7 @@
       font-family: 'DM Serif Display', serif;
       font-size: 18rem;
       font-style: italic;
-      color: rgba(196,150,58,0.04);
+      color: rgba(255, 153, 0,0.04);
       pointer-events: none;
       line-height: 1;
       white-space: nowrap;
@@ -555,7 +555,7 @@
       position: absolute;
       bottom: 0; left: 0; right: 0;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
     }
 
     .hero-inner {
@@ -574,7 +574,7 @@
       animation: fadeUp 0.9s ease forwards 0.25s;
     }
 
-    .hero h1 em { font-style: italic; color: var(--rosa-antiguo); }
+    .hero h1 em { font-style: italic; color: #FF9900; }
 
     .hero p {
       font-size: 1rem;
@@ -628,7 +628,7 @@
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--azul-tinta);
-      border: 1px solid rgba(22,36,53,0.18);
+      border: 1px solid rgba(20, 44, 75,0.18);
       padding: 0.35rem 0.9rem;
     }
 
@@ -679,7 +679,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 1px;
-      background: rgba(22,36,53,0.08);
+      background: rgba(20, 44, 75,0.08);
     }
 
     .patron-item {
@@ -739,7 +739,7 @@
       display: flex;
       flex-direction: column;
       gap: 1px;
-      background: rgba(22,36,53,0.07);
+      background: rgba(20, 44, 75,0.07);
     }
 
     .estilo-item {
@@ -753,7 +753,7 @@
     .estilo-num {
       font-family: 'DM Serif Display', serif;
       font-size: 1.4rem;
-      color: rgba(22,36,53,0.12);
+      color: rgba(20, 44, 75,0.12);
       font-style: italic;
       flex-shrink: 0;
       width: 32px;
@@ -769,7 +769,7 @@
     .guias-capsula {
       padding: 6rem 4rem;
       background: var(--gris-calido);
-      border-top: 1px solid rgba(22,36,53,0.06);
+      border-top: 1px solid rgba(20, 44, 75,0.06);
     }
 
     .guias-capsula-inner {
@@ -778,7 +778,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2px;
-      background: rgba(22,36,53,0.07);
+      background: rgba(20, 44, 75,0.07);
     }
 
     /* guías card */
@@ -795,7 +795,7 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--ambar-dorado);
-      border: 1px solid rgba(196,150,58,0.3);
+      border: 1px solid rgba(255, 153, 0,0.3);
       padding: 0.3rem 0.8rem;
       margin-bottom: 1.5rem;
     }
@@ -823,7 +823,7 @@
 
     .guia-tema {
       padding: 0.8rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.07);
+      border-bottom: 1px solid rgba(20, 44, 75,0.07);
       font-size: 1rem;
       color: var(--texto-oscuro);
       display: flex;
@@ -831,7 +831,7 @@
       align-items: flex-start;
     }
 
-    .guia-tema:first-child { border-top: 1px solid rgba(22,36,53,0.07); }
+    .guia-tema:first-child { border-top: 1px solid rgba(20, 44, 75,0.07); }
 
     .guia-tema::before {
       content: '◦';
@@ -856,7 +856,7 @@
       margin-bottom: 1rem;
     }
 
-    .capsula-card h2 em { font-style: italic; color: var(--rosa-antiguo); }
+    .capsula-card h2 em { font-style: italic; color: #FF9900; }
 
     .capsula-card > p {
       font-size: 1rem;
@@ -873,7 +873,7 @@
 
     .capsula-form input {
       background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(196,150,58,0.25);
+      border: 1px solid rgba(255, 153, 0,0.25);
       padding: 14px 18px;
       font-family: 'Jost', sans-serif;
       font-size: 0.9rem;
@@ -919,22 +919,22 @@
     }
 
     .capsula-msg.ok {
-      background: rgba(196,150,58,0.12);
+      background: rgba(255, 153, 0,0.12);
       color: var(--ambar-dorado);
-      border: 1px solid rgba(196,150,58,0.25);
+      border: 1px solid rgba(255, 153, 0,0.25);
     }
 
     .capsula-msg.error {
-      background: rgba(181,112,122,0.12);
+      background: rgba(70, 59, 112,0.12);
       color: var(--rosa-antiguo);
-      border: 1px solid rgba(181,112,122,0.25);
+      border: 1px solid rgba(70, 59, 112,0.25);
     }
 
     /* ── Recursos externos ────────────────────────────────── */
     .externos {
       padding: 6rem 4rem;
       background: var(--blanco);
-      border-top: 1px solid rgba(22,36,53,0.06);
+      border-top: 1px solid rgba(20, 44, 75,0.06);
     }
 
     .externos-inner {
@@ -973,14 +973,14 @@
 
     .externo-item {
       padding: 1.8rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.07);
+      border-bottom: 1px solid rgba(20, 44, 75,0.07);
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 2rem;
     }
 
-    .externo-item:first-child { border-top: 1px solid rgba(22,36,53,0.07); }
+    .externo-item:first-child { border-top: 1px solid rgba(20, 44, 75,0.07); }
 
     .externo-org {
       font-size: 0.75rem;
@@ -1012,7 +1012,7 @@
       text-transform: uppercase;
       color: var(--texto-medio);
       text-decoration: none;
-      border-bottom: 1px solid rgba(22,36,53,0.15);
+      border-bottom: 1px solid rgba(20, 44, 75,0.15);
       padding-bottom: 2px;
       white-space: nowrap;
       transition: all 0.2s;

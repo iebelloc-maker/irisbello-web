@@ -195,20 +195,20 @@
        VARIABLES OFICIALES — NO MODIFICAR
     ════════════════════════════════════════════════════════ */
     :root {
-      --azul-tinta:   #162435;
-      --rosa-antiguo: #B5707A;
-      --ambar-dorado: #C4963A;
+      --azul-tinta:   #142C4B;
+      --rosa-antiguo: #463B70;
+      --ambar-dorado: #FF9900;
       --blanco:       #FFFFFF;
-      --medianoche:   #0B1520;
-      --azul-suave:   #1e3349;
-      --gris-calido:  #f4f1ee;
-      --crema:        #faf8f5;
-      --texto-oscuro: #1a2530;
+      --medianoche:   #0B1A2E;
+      --azul-suave:   #1F3B60;
+      --gris-calido:  #EDEFF2;
+      --crema:        #F5F6F8;
+      --texto-oscuro: #14233A;
       --texto-medio:  #4a5568;
       --texto-suave:  #4e5e6e;
       --texto-claro:  rgba(201, 205, 212, 0.75);
-      --rosa-clara:   #cc8890;
-      --rosa-suave:   #f5eaeb;
+      --rosa-clara:   #6E62A3;
+      --rosa-suave:   #ECEAF4;
     }
 
     /* ═══════════════════════════════════════════════════════
@@ -245,7 +245,7 @@
       justify-content: space-between;
       align-items: center;
       background: var(--blanco);
-      border-bottom: 1px solid rgba(196, 150, 58, 0.2);
+      border-bottom: 1px solid rgba(255, 153, 0, 0.2);
     }
 
     .nav-logo {
@@ -311,13 +311,13 @@
 
     .nav-dropdown-inner {
       background: var(--blanco);
-      border: 1px solid rgba(196, 150, 58, 0.18);
+      border: 1px solid rgba(255, 153, 0, 0.18);
       min-width: 220px;
       list-style: none;
-      box-shadow: 0 12px 40px rgba(22, 36, 53, 0.12);
+      box-shadow: 0 12px 40px rgba(20, 44, 75, 0.12);
     }
 
-    .nav-dropdown-inner li { border-bottom: 1px solid rgba(22, 36, 53, 0.05); }
+    .nav-dropdown-inner li { border-bottom: 1px solid rgba(20, 44, 75, 0.05); }
     .nav-dropdown-inner li:last-child { border-bottom: none; }
 
     .nav-dropdown-inner li a {
@@ -406,8 +406,8 @@
       flex: 1;
     }
 
-    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(22, 36, 53, 0.07); }
-    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(22, 36, 53, 0.07); }
+    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(20, 44, 75, 0.07); }
+    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(20, 44, 75, 0.07); }
 
     .nav-mobile-menu ul li a {
       display: block;
@@ -430,7 +430,7 @@
     .nav-mobile-sub {
       display: none;
       flex-direction: column;
-      background: rgba(22, 36, 53, 0.03);
+      background: rgba(20, 44, 75, 0.03);
       margin-bottom: 0.5rem;
     }
 
@@ -440,7 +440,7 @@
       padding: 0.9rem 1.2rem !important;
       font-size: 0.88rem !important;
       color: var(--texto-medio) !important;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.05) !important;
+      border-bottom: 1px solid rgba(20, 44, 75, 0.05) !important;
       border-top: none !important;
     }
 
@@ -449,7 +449,7 @@
     .nav-mobile-cta {
       margin-top: 2rem;
       padding-top: 2rem;
-      border-top: 1px solid rgba(22, 36, 53, 0.07);
+      border-top: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-cta a {
@@ -475,7 +475,7 @@
     footer {
       background: var(--azul-tinta);
       padding: 5rem 4rem 3rem;
-      border-top: 1px solid rgba(196, 150, 58, 0.15);
+      border-top: 1px solid rgba(255, 153, 0, 0.15);
     }
 
     .footer-grid {
@@ -500,7 +500,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--rosa-antiguo);
+      color: #FF9900;
       margin-top: 4px;
       display: block;
     }
@@ -666,7 +666,7 @@
       position: absolute;
       bottom: 0; left: 0; right: 0;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
     }
 
     .hero-text {
@@ -704,7 +704,7 @@
       animation: fadeUp 0.9s ease forwards 0.35s;
     }
 
-    .hero h1 em { font-style: italic; color: var(--rosa-antiguo); }
+    .hero h1 em { font-style: italic; color: #FF9900; }
 
     .hero-bio {
       font-size: 1rem;
@@ -832,13 +832,13 @@
 
     .senal-item {
       padding: 1.4rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.08);
+      border-bottom: 1px solid rgba(20, 44, 75,0.08);
       display: flex;
       gap: 1.2rem;
       align-items: flex-start;
     }
 
-    .senal-item:first-child { border-top: 1px solid rgba(22,36,53,0.08); }
+    .senal-item:first-child { border-top: 1px solid rgba(20, 44, 75,0.08); }
 
     .senal-icon {
       color: var(--rosa-antiguo);
@@ -897,14 +897,14 @@
 
     .credencial-item {
       padding: 1.3rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.07);
+      border-bottom: 1px solid rgba(20, 44, 75,0.07);
       display: grid;
       grid-template-columns: 28px 1fr;
       gap: 1rem;
       align-items: start;
     }
 
-    .credencial-item:first-child { border-top: 1px solid rgba(22,36,53,0.07); }
+    .credencial-item:first-child { border-top: 1px solid rgba(20, 44, 75,0.07); }
 
     .credencial-punto {
       width: 6px;
@@ -931,8 +931,8 @@
     .seguros {
       padding: 4rem 4rem;
       background: var(--gris-calido);
-      border-top: 1px solid rgba(22,36,53,0.06);
-      border-bottom: 1px solid rgba(22,36,53,0.06);
+      border-top: 1px solid rgba(20, 44, 75,0.06);
+      border-bottom: 1px solid rgba(20, 44, 75,0.06);
     }
 
     .seguros-inner {
@@ -964,14 +964,14 @@
 
     .seguro-item {
       padding: 1rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.07);
+      border-bottom: 1px solid rgba(20, 44, 75,0.07);
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
     }
 
-    .seguro-item:first-child { border-top: 1px solid rgba(22,36,53,0.07); }
+    .seguro-item:first-child { border-top: 1px solid rgba(20, 44, 75,0.07); }
 
     .seguro-nombre {
       font-size: 1rem;
@@ -1010,7 +1010,7 @@
       font-family: 'DM Serif Display', serif;
       font-size: 18rem;
       font-style: italic;
-      color: rgba(196,150,58,0.035);
+      color: rgba(255, 153, 0,0.035);
       pointer-events: none;
       line-height: 1;
       white-space: nowrap;
@@ -1030,7 +1030,7 @@
       margin-bottom: 1.4rem;
     }
 
-    .cierre h2 em { font-style: italic; color: #cc8890; }
+    .cierre h2 em { font-style: italic; color: #FF9900; }
 
     .cierre p {
       font-size: 1rem;
@@ -1293,7 +1293,7 @@
           <div>
             <span class="credencial-texto">Publicaciones en revistas científicas</span>
             <span class="credencial-sub">Participación en comités académicos y éticos</span>
-            <span class="credencial-sub"><a href="https://orcid.org/0000-0002-3791-2850" target="_blank" rel="noopener" style="color: var(--ambar-dorado); text-decoration: none; border-bottom: 1px solid rgba(196,150,58,0.3); transition: border-color 0.2s;">orcid.org/0000-0002-3791-2850</a></span>
+            <span class="credencial-sub"><a href="https://orcid.org/0000-0002-3791-2850" target="_blank" rel="noopener" style="color: var(--ambar-dorado); text-decoration: none; border-bottom: 1px solid rgba(255, 153, 0,0.3); transition: border-color 0.2s;">orcid.org/0000-0002-3791-2850</a></span>
           </div>
         </div>
       </div>

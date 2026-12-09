@@ -116,20 +116,20 @@
        VARIABLES OFICIALES — NO MODIFICAR
     ════════════════════════════════════════════════════════ */
     :root {
-      --azul-tinta:   #162435;
-      --rosa-antiguo: #B5707A;
-      --ambar-dorado: #C4963A;
+      --azul-tinta:   #142C4B;
+      --rosa-antiguo: #463B70;
+      --ambar-dorado: #FF9900;
       --blanco:       #FFFFFF;
-      --medianoche:   #0B1520;
-      --azul-suave:   #1e3349;
-      --gris-calido:  #f4f1ee;
-      --crema:        #faf8f5;
-      --texto-oscuro: #1a2530;
+      --medianoche:   #0B1A2E;
+      --azul-suave:   #1F3B60;
+      --gris-calido:  #EDEFF2;
+      --crema:        #F5F6F8;
+      --texto-oscuro: #14233A;
       --texto-medio:  #4a5568;
       --texto-suave:  #4e5e6e;
       --texto-claro:  rgba(201, 205, 212, 0.75);
-      --rosa-clara:   #cc8890;
-      --rosa-suave:   #f5eaeb;
+      --rosa-clara:   #6E62A3;
+      --rosa-suave:   #ECEAF4;
     }
 
     /* ═══════════════════════════════════════════════════════
@@ -166,7 +166,7 @@
       justify-content: space-between;
       align-items: center;
       background: var(--blanco);
-      border-bottom: 1px solid rgba(196, 150, 58, 0.2);
+      border-bottom: 1px solid rgba(255, 153, 0, 0.2);
     }
 
     .nav-logo {
@@ -232,13 +232,13 @@
 
     .nav-dropdown-inner {
       background: var(--blanco);
-      border: 1px solid rgba(196, 150, 58, 0.18);
+      border: 1px solid rgba(255, 153, 0, 0.18);
       min-width: 220px;
       list-style: none;
-      box-shadow: 0 12px 40px rgba(22, 36, 53, 0.12);
+      box-shadow: 0 12px 40px rgba(20, 44, 75, 0.12);
     }
 
-    .nav-dropdown-inner li { border-bottom: 1px solid rgba(22, 36, 53, 0.05); }
+    .nav-dropdown-inner li { border-bottom: 1px solid rgba(20, 44, 75, 0.05); }
     .nav-dropdown-inner li:last-child { border-bottom: none; }
 
     .nav-dropdown-inner li a {
@@ -327,8 +327,8 @@
       flex: 1;
     }
 
-    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(22, 36, 53, 0.07); }
-    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(22, 36, 53, 0.07); }
+    .nav-mobile-menu ul li { border-bottom: 1px solid rgba(20, 44, 75, 0.07); }
+    .nav-mobile-menu ul li:first-child { border-top: 1px solid rgba(20, 44, 75, 0.07); }
 
     .nav-mobile-menu ul li a {
       display: block;
@@ -351,7 +351,7 @@
     .nav-mobile-sub {
       display: none;
       flex-direction: column;
-      background: rgba(22, 36, 53, 0.03);
+      background: rgba(20, 44, 75, 0.03);
       margin-bottom: 0.5rem;
     }
 
@@ -361,7 +361,7 @@
       padding: 0.9rem 1.2rem !important;
       font-size: 0.88rem !important;
       color: var(--texto-medio) !important;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.05) !important;
+      border-bottom: 1px solid rgba(20, 44, 75, 0.05) !important;
       border-top: none !important;
     }
 
@@ -370,7 +370,7 @@
     .nav-mobile-cta {
       margin-top: 2rem;
       padding-top: 2rem;
-      border-top: 1px solid rgba(22, 36, 53, 0.07);
+      border-top: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-cta a {
@@ -396,7 +396,7 @@
     footer {
       background: var(--azul-tinta);
       padding: 5rem 4rem 3rem;
-      border-top: 1px solid rgba(196, 150, 58, 0.15);
+      border-top: 1px solid rgba(255, 153, 0, 0.15);
     }
 
     .footer-grid {
@@ -421,7 +421,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--rosa-antiguo);
+      color: #FF9900;
       margin-top: 4px;
       display: block;
     }
@@ -605,7 +605,7 @@
       font-family: 'DM Serif Display', serif;
       font-size: 18rem;
       font-style: italic;
-      color: rgba(196,150,58,0.04);
+      color: rgba(255, 153, 0,0.04);
       pointer-events: none;
       line-height: 1;
       white-space: nowrap;
@@ -616,7 +616,7 @@
       position: absolute;
       bottom: 0; left: 0; right: 0;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
     }
 
     .hero-inner {
@@ -635,7 +635,7 @@
       animation: fadeUp 0.9s ease forwards 0.25s;
     }
 
-    .hero h1 em { font-style: italic; color: var(--rosa-antiguo); }
+    .hero h1 em { font-style: italic; color: #FF9900; }
 
     .hero p {
       font-size: 1rem;
@@ -657,7 +657,7 @@
       position: absolute;
       top: 0; left: 4rem; right: 4rem;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.35), transparent);
     }
 
     .main-inner {
@@ -755,7 +755,7 @@
 
     .channel-item {
       padding: 1.8rem 0;
-      border-bottom: 1px solid rgba(22,36,53,0.07);
+      border-bottom: 1px solid rgba(20, 44, 75,0.07);
       display: grid;
       grid-template-columns: 1fr auto;
       align-items: center;
@@ -786,7 +786,7 @@
       text-transform: uppercase;
       color: var(--texto-medio);
       text-decoration: none;
-      border-bottom: 1px solid rgba(22,36,53,0.15);
+      border-bottom: 1px solid rgba(20, 44, 75,0.15);
       padding-bottom: 2px;
       white-space: nowrap;
       transition: all 0.2s;
@@ -806,7 +806,7 @@
       position: absolute;
       top: 0; left: 4rem; right: 4rem;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.35), transparent);
     }
 
     .lugar-inner {
@@ -882,7 +882,7 @@
       position: absolute;
       top: 0; left: 4rem; right: 4rem;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.35), transparent);
     }
 
     .colabs-inner {
@@ -925,7 +925,7 @@
       letter-spacing: 0.1em;
       color: var(--texto-medio);
       padding: 0.4rem 0.9rem;
-      border: 1px solid rgba(22,36,53,0.1);
+      border: 1px solid rgba(20, 44, 75,0.1);
       text-transform: uppercase;
     }
 

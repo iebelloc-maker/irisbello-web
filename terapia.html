@@ -185,20 +185,20 @@
        VARIABLES OFICIALES — NO MODIFICAR
     ════════════════════════════════════════════════════════ */
     :root {
-      --azul-tinta:   #162435;
-      --rosa-antiguo: #B5707A;
-      --ambar-dorado: #C4963A;
+      --azul-tinta:   #142C4B;
+      --rosa-antiguo: #463B70;
+      --ambar-dorado: #FF9900;
       --blanco:       #FFFFFF;
-      --medianoche:   #0B1520;
-      --azul-suave:   #1e3349;
-      --gris-calido:  #f4f1ee;
-      --crema:        #faf8f5;
-      --texto-oscuro: #1a2530;
+      --medianoche:   #0B1A2E;
+      --azul-suave:   #1F3B60;
+      --gris-calido:  #EDEFF2;
+      --crema:        #F5F6F8;
+      --texto-oscuro: #14233A;
       --texto-medio:  #4a5568;
       --texto-suave:  #4e5e6e;
       --texto-claro:  rgba(201, 205, 212, 0.75);
-      --rosa-clara:   #cc8890;
-      --rosa-suave:   #f5eaeb;
+      --rosa-clara:   #6E62A3;
+      --rosa-suave:   #ECEAF4;
     }
 
     /* ═══════════════════════════════════════════════════════
@@ -242,7 +242,7 @@
       justify-content: space-between;
       align-items: center;
       background: var(--blanco);
-      border-bottom: 1px solid rgba(196, 150, 58, 0.2);
+      border-bottom: 1px solid rgba(255, 153, 0, 0.2);
     }
 
     .nav-logo {
@@ -308,14 +308,14 @@
 
     .nav-dropdown-inner {
       background: var(--blanco);
-      border: 1px solid rgba(196, 150, 58, 0.18);
+      border: 1px solid rgba(255, 153, 0, 0.18);
       min-width: 220px;
       list-style: none;
-      box-shadow: 0 12px 40px rgba(22, 36, 53, 0.12);
+      box-shadow: 0 12px 40px rgba(20, 44, 75, 0.12);
     }
 
     .nav-dropdown-inner li {
-      border-bottom: 1px solid rgba(22, 36, 53, 0.05);
+      border-bottom: 1px solid rgba(20, 44, 75, 0.05);
     }
 
     .nav-dropdown-inner li:last-child { border-bottom: none; }
@@ -407,11 +407,11 @@
     }
 
     .nav-mobile-menu ul li {
-      border-bottom: 1px solid rgba(22, 36, 53, 0.07);
+      border-bottom: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-menu ul li:first-child {
-      border-top: 1px solid rgba(22, 36, 53, 0.07);
+      border-top: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-menu ul li a {
@@ -440,7 +440,7 @@
     .nav-mobile-sub {
       display: none;
       flex-direction: column;
-      background: rgba(22, 36, 53, 0.03);
+      background: rgba(20, 44, 75, 0.03);
       margin-bottom: 0.5rem;
     }
 
@@ -450,7 +450,7 @@
       padding: 0.9rem 1.2rem !important;
       font-size: 0.88rem !important;
       color: var(--texto-medio) !important;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.05) !important;
+      border-bottom: 1px solid rgba(20, 44, 75, 0.05) !important;
       border-top: none !important;
     }
 
@@ -459,7 +459,7 @@
     .nav-mobile-cta {
       margin-top: 2rem;
       padding-top: 2rem;
-      border-top: 1px solid rgba(22, 36, 53, 0.07);
+      border-top: 1px solid rgba(20, 44, 75, 0.07);
     }
 
     .nav-mobile-cta a {
@@ -485,7 +485,7 @@
     footer {
       background: var(--azul-tinta);
       padding: 5rem 4rem 3rem;
-      border-top: 1px solid rgba(196, 150, 58, 0.15);
+      border-top: 1px solid rgba(255, 153, 0, 0.15);
     }
 
     .footer-grid {
@@ -510,7 +510,7 @@
       font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--rosa-antiguo);
+      color: #FF9900;
       margin-top: 4px;
       display: block;
     }
@@ -722,7 +722,7 @@
       font-family: 'DM Serif Display', serif;
       font-size: 18rem;
       font-style: italic;
-      color: rgba(196,150,58,0.04);
+      color: rgba(255, 153, 0,0.04);
       pointer-events: none;
       line-height: 1;
       white-space: nowrap;
@@ -733,7 +733,7 @@
       position: absolute;
       bottom: 0; left: 0; right: 0;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);
     }
 
     .hero-tag {
@@ -768,7 +768,7 @@
       animation: fadeUp 0.9s ease forwards 0.35s;
     }
 
-    .hero h1 em { font-style: italic; color: var(--rosa-antiguo); }
+    .hero h1 em { font-style: italic; color: #FF9900; }
 
     .hero-sub {
       font-size: 1rem;
@@ -826,7 +826,7 @@
       font-weight: 400;
       letter-spacing: 0.08em;
       text-decoration: none;
-      border-bottom: 1px solid rgba(22,36,53,0.3);
+      border-bottom: 1px solid rgba(20, 44, 75,0.3);
       padding-bottom: 2px;
       transition: color 0.2s, border-color 0.2s;
     }
@@ -844,7 +844,7 @@
       max-width: 360px;
     }
 
-    .meta-block { display: flex; flex-direction: column; gap: 1px; background: rgba(196,150,58,0.45); width: 100%; }
+    .meta-block { display: flex; flex-direction: column; gap: 1px; background: rgba(255, 153, 0,0.45); width: 100%; }
 
     .meta-item {
       background: var(--azul-suave);
@@ -934,14 +934,14 @@
 
     .signal-item {
       padding: 1.4rem 0;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.08);
+      border-bottom: 1px solid rgba(20, 44, 75, 0.08);
       display: flex;
       gap: 1.2rem;
       align-items: flex-start;
     }
 
     .signal-item:first-child {
-      border-top: 1px solid rgba(22, 36, 53, 0.08);
+      border-top: 1px solid rgba(20, 44, 75, 0.08);
     }
 
     .signal-icon {
@@ -1096,7 +1096,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1px;
-      background: rgba(22, 36, 53, 0.08);
+      background: rgba(20, 44, 75, 0.08);
     }
 
     .nivel-card {
@@ -1138,7 +1138,7 @@
     .modelos-strip {
       margin-top: 4rem;
       padding-top: 3rem;
-      border-top: 1px solid rgba(22, 36, 53, 0.08);
+      border-top: 1px solid rgba(20, 44, 75, 0.08);
     }
 
     .modelos-strip p {
@@ -1162,7 +1162,7 @@
       font-weight: 400;
       letter-spacing: 0.08em;
       color: var(--azul-tinta);
-      border: 1px solid rgba(22, 36, 53, 0.18);
+      border: 1px solid rgba(20, 44, 75, 0.18);
       padding: 0.4rem 1rem;
     }
 
@@ -1192,7 +1192,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2px;
-      background: rgba(22, 36, 53, 0.07);
+      background: rgba(20, 44, 75, 0.07);
     }
 
     .cambio-item {
@@ -1270,7 +1270,7 @@
 
     .incluye-item {
       padding: 2rem 0;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.08);
+      border-bottom: 1px solid rgba(20, 44, 75, 0.08);
       display: grid;
       grid-template-columns: auto 1fr;
       gap: 1.5rem;
@@ -1278,7 +1278,7 @@
     }
 
     .incluye-item:first-child {
-      border-top: 1px solid rgba(22, 36, 53, 0.08);
+      border-top: 1px solid rgba(20, 44, 75, 0.08);
     }
 
     .incluye-momento {
@@ -1346,18 +1346,18 @@
       grid-template-columns: 56px 1fr;
       gap: 2rem;
       padding: 2.2rem 0;
-      border-bottom: 1px solid rgba(22, 36, 53, 0.08);
+      border-bottom: 1px solid rgba(20, 44, 75, 0.08);
       align-items: start;
     }
 
     .paso:first-child {
-      border-top: 1px solid rgba(22, 36, 53, 0.08);
+      border-top: 1px solid rgba(20, 44, 75, 0.08);
     }
 
     .paso-num {
       width: 40px;
       height: 40px;
-      border: 1px solid rgba(22, 36, 53, 0.15);
+      border: 1px solid rgba(20, 44, 75, 0.15);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1384,7 +1384,7 @@
     .proceso-cupos {
       margin-top: 3rem;
       padding: 2rem 2.5rem;
-      background: rgba(181, 112, 122, 0.08);
+      background: rgba(70, 59, 112, 0.08);
       border-left: 2px solid var(--rosa-antiguo);
     }
 
@@ -1415,7 +1415,7 @@
 
     .cierre h2 em {
       font-style: italic;
-      color: #cc8890;
+      color: #6E62A3;
     }
 
     .cierre p {
@@ -1468,7 +1468,7 @@
   
 
   /* ── Terapia specific CSS ── */
-.situacion-item { border-bottom: 1px solid rgba(22,36,53,0.06); cursor: pointer; }
+.situacion-item { border-bottom: 1px solid rgba(20, 44, 75,0.06); cursor: pointer; }
 .situacion-item:last-child { border-bottom: none; }
 
 .situacion-header { padding: 1rem 0; display: flex; justify-content: space-between; align-items: center; }
@@ -1616,7 +1616,7 @@
 .proceso-cierre-nuevo {
   background: var(--blanco);
   padding: 32px 40px;
-  border: 1px solid #e8e4e0;
+  border: 1px solid #DFE3E9;
   text-align: center;
 }
 
@@ -1665,7 +1665,7 @@
   transition: border-color 0.2s, background 0.2s;
 }
 
-.herramienta-item-nueva:hover { border-bottom-color: var(--ambar-dorado); background: #EDEAE7; }
+.herramienta-item-nueva:hover { border-bottom-color: var(--ambar-dorado); background: #E8EBEF; }
 
 
 .herramienta-sigla-nueva {
@@ -1736,7 +1736,7 @@
 .comp-bloque-nuevo.activo .btn-ghost { color: var(--blanco); border-color: rgba(255,255,255,0.4); }
 
 
-.faq-item-nueva { border-bottom: 1px solid #e8e4e0; }
+.faq-item-nueva { border-bottom: 1px solid #DFE3E9; }
 
 
 .faq-pregunta-nueva {
@@ -1908,7 +1908,7 @@
   }
   .hero--photo > div:nth-child(3) > div:last-child > div {
     border-right: none !important;
-    border-top: 1px solid rgba(196,150,58,0.2) !important;
+    border-top: 1px solid rgba(255, 153, 0,0.2) !important;
     padding: 0.8rem 0 0 !important;
     display: grid !important;
     grid-template-columns: repeat(4,1fr) !important;
@@ -1918,7 +1918,7 @@
   .hero--photo > div:nth-child(3) > div:last-child > div > div {
     padding: 0 0.4rem !important;
     border-bottom: none !important;
-    border-right: 1px solid rgba(196,150,58,0.12) !important;
+    border-right: 1px solid rgba(255, 153, 0,0.12) !important;
     text-align: center !important;
   }
   .hero--photo > div:nth-child(3) > div:last-child > div > div:last-child {
@@ -2227,12 +2227,12 @@
 
   <div style="margin-top:1.5rem;max-width:680px;">
     <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;">
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-top:1px solid rgba(22,36,53,0.07);border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Estado de ánimo:</strong> trastorno bipolar, depresión, tristeza persistente</li>
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Ansiedad:</strong> ansiedad generalizada, pánico, fobias, ansiedad social</li>
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trauma y estrés:</strong> TEPT, TEPT complejo (TEPT-C), trastorno de adaptación</li>
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trastornos disociativos:</strong> trastorno disociativo de identidad, despersonalización, desrealización</li>
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trastornos de personalidad:</strong> trastorno límite de personalidad (TLP), trastorno narcisista de personalidad (TPN), trastorno dependiente, trastorno evitativo, otros trastornos de personalidad</li>
-      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(22,36,53,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Síntomas somáticos:</strong> malestares sin causa orgánica, dolor crónico</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-top:1px solid rgba(20, 44, 75,0.07);border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Estado de ánimo:</strong> trastorno bipolar, depresión, tristeza persistente</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Ansiedad:</strong> ansiedad generalizada, pánico, fobias, ansiedad social</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trauma y estrés:</strong> TEPT, TEPT complejo (TEPT-C), trastorno de adaptación</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trastornos disociativos:</strong> trastorno disociativo de identidad, despersonalización, desrealización</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Trastornos de personalidad:</strong> trastorno límite de personalidad (TLP), trastorno narcisista de personalidad (TPN), trastorno dependiente, trastorno evitativo, otros trastornos de personalidad</li>
+      <li style="font-size:1rem;color:var(--texto-medio);line-height:1.55;padding:10px 0;border-bottom:1px solid rgba(20, 44, 75,0.07);"><strong style="color:var(--texto-oscuro);font-weight:500;">Síntomas somáticos:</strong> malestares sin causa orgánica, dolor crónico</li>
     </ul>
   </div>
 
@@ -2272,7 +2272,7 @@
 
 
 <!-- ── Inversión ── -->
-<section style="padding: 4rem 4rem; background: var(--gris-calido); border-top: 1px solid rgba(196,150,58,0.15); border-bottom: 1px solid rgba(196,150,58,0.15);">
+<section style="padding: 4rem 4rem; background: var(--gris-calido); border-top: 1px solid rgba(255, 153, 0,0.15); border-bottom: 1px solid rgba(255, 153, 0,0.15);">
   <div style="max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
     <div>
       <span style="font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ambar-dorado); display: block; margin-bottom: 10px;">Inversión</span>
@@ -2287,12 +2287,12 @@
 
 <!-- ── CTA ── -->
 <section style="padding: 9rem 4rem; background: var(--azul-tinta); text-align: center; position: relative; overflow: hidden;">
-  <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(181,112,122,0.09) 0%, transparent 65%); pointer-events: none;"></div>
-  <div style="position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(196,150,58,0.3), transparent);"></div>
+  <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(70, 59, 112,0.09) 0%, transparent 65%); pointer-events: none;"></div>
+  <div style="position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 153, 0,0.3), transparent);"></div>
   <div style="max-width: 680px; margin: 0 auto; position: relative; z-index: 1;" class="reveal">
     <div style="font-size: 0.78rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ambar-dorado); margin-bottom: 1.5rem;">Primera conversación · Sin compromiso</div>
     <h2 style="font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 400; line-height: 1.25; color: var(--blanco); margin-bottom: 1.2rem;">
-      No necesitas estar peor<br>para <em style="font-style: italic; color: var(--rosa-antiguo);">venir a consulta.</em>
+      No necesitas estar peor<br>para <em style="font-style: italic; color: #FF9900;">venir a consulta.</em>
     </h2>
     <p style="font-size: 0.93rem; color: rgba(201,205,212,0.7); line-height: 1.85; max-width: 460px; margin: 0 auto 3rem;">Lo que no se atiende no desaparece. Sigue ahí, organizando.</p>
     <a href="https://wa.me/18098481234?text=Hola%2C%20me%20interesa%20comenzar%20terapia%20individual" target="_blank" class="btn-primary-white">Quiero una consulta</a>
