@@ -811,7 +811,7 @@
 
     /* ── Conoceme bridge ── */
     .conoceme-bridge {
-      background: var(--gris-calido);
+      background: #fff;
       border-top: 1px solid rgba(196,150,58,0.15);
       border-bottom: 1px solid rgba(196,150,58,0.15);
     }
@@ -1133,6 +1133,27 @@
 
     /* ── Hero: altura según contenido (evita recortar credenciales) ── */
     .hero.hero-fullvh { height: auto !important; min-height: calc(100vh - 80px); }
+      /* ── Enfoque clínico: centrado, en azul ── */
+    /* Cómo trabajo: fondo gris claro a todo el ancho, tarjetas blancas */
+    .enfoque { background: #F5F6F8; box-shadow: 0 0 0 100vmax #F5F6F8; clip-path: inset(0 -100vmax); text-align: center; }
+    .enfoque-inner { max-width: 1000px; margin: 0 auto; }
+    .enfoque h2 { color: #142C4B; }
+    .enfoque h2 em { font-style: italic; color: #B5707A; }
+    .enfoque-intro { color: #4a5568; font-size: 17px; line-height: 1.75; max-width: 720px; margin: 0 auto; }
+    .enfoque-box { margin-top: 56px; }
+    .enfoque-sub { font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #C4963A; margin: 0 0 24px; }
+    .enfoque-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .enfoque-item { background: #fff; border-top: 2px solid #C4963A; border-radius: 2px; padding: 28px 24px; }
+    .enfoque-item h3 { font-size: 1.25rem; color: #142C4B; margin-bottom: 10px; }
+    .enfoque-item p { font-size: 16px; line-height: 1.7; color: #4a5568; margin: 0; }
+    .enfoque-promesa { margin: 40px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.45rem; line-height: 1.4; color: #142C4B; }
+    .enfoque-promesa em { font-style: italic; color: #B5707A; }
+    .enfoque-accion { margin-top: 32px; text-align: center; }
+    @media (max-width: 900px) {
+      .enfoque-grid { grid-template-columns: 1fr; gap: 16px; }
+      .enfoque-box { margin-top: 40px; }
+      .enfoque-promesa { font-size: 1.25rem; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -1393,51 +1414,33 @@
         <p><strong style="font-weight:400;">No hace falta que sepas ponerle nombre. Empezamos por lo que sí sabes: que algo no está bien.</strong></p>
       </div>
     </div>
-    <p style="margin-top:1.5rem;"><a href="terapia.html" class="btn-secondary">Conocer la terapia individual</a></p>
   </section>
 
-  <!-- Enfoque clínico -->
-  <section>
-    <span class="section-label">Enfoque clínico</span>
-    <h2>Entender lo que te pasa abre la puerta.<br>Elegir qué hacer con ello es el objetivo.</h2>
-    <p class="section-intro">En terapia miramos con calma qué hay detrás de lo que sientes y qué lo mantiene, para que en esos momentos que siempre acaban igual no respondas con el mismo silencio, el mismo enfado o la misma emoción de siempre.</p>
-    <p class="section-intro" style="margin-bottom:28px;">Mi trabajo integra tres elementos:</p>
-    <div class="servicios-grid">
-      <div class="servicio-card">
-        <h3>Evidencia científica</h3>
-        <p>Formación en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres y enfoques respaldados por la investigación.</p>
-      </div>
-      <div class="servicio-card">
-        <h3>Criterio clínico</h3>
-        <p>Antes de intervenir, entendemos qué hay detrás de lo que te pasa.</p>
-      </div>
-      <div class="servicio-card">
-        <h3>Humanidad</h3>
-        <p>Un espacio de confianza donde puedes hablar con honestidad, a tu ritmo.</p>
-      </div>
-    </div>
-    <p style="margin-top:2.5rem;font-size:17px;line-height:1.7;color:#142C4B;font-weight:400;">No se trata solo de entender tu historia. Se trata de que puedas vivir con más libertad.</p>
-  </section>
-
-  <!-- Servicios -->
-  <section id="servicios">
-    <span class="section-label">Mis servicios</span>
-    <h2>Cómo trabajo</h2>
-    <div class="servicios-grid" style="grid-template-columns:1fr;">
-      <div class="servicio-card">
-        <h3>Terapia Individual</h3>
-        <div class="servicio-cuerpo">
-          <p><strong class="servicio-lead">No trabajo con síntomas sueltos. Trabajo con lo que los organiza.</strong></p>
-          <p>Para adultos que funcionan por fuera y repiten lo mismo por dentro: en sus relaciones, en el trabajo, consigo. Primero entendemos qué lo sostiene. Después trabajamos sobre eso.</p>
-          <ul class="servicio-lista">
-            <li>Atención individual.</li>
-            <li>Sesiones de 50 minutos.</li>
-            <li>Frecuencia semanal o quincenal, según el caso.</li>
-            <li>Presencial en Santo Domingo u online, también si vives fuera del país.</li>
-          </ul>
+  <!-- Cómo trabajo (enfoque + terapia individual en una sola sección) -->
+  <section class="enfoque" id="como-trabajo">
+    <div class="enfoque-inner">
+      <span class="section-label">Cómo trabajo</span>
+      <h2>Entender lo que te pasa abre la puerta.<br><em>Elegir qué hacer con ello es el objetivo.</em></h2>
+      <p class="enfoque-intro">En terapia miramos con calma qué hay detrás de lo que sientes y qué lo mantiene, para que en esos momentos que siempre acaban igual no respondas con el mismo silencio, el mismo enfado o la misma emoción de siempre.</p>
+      <div class="enfoque-box">
+        <p class="enfoque-sub">Mi trabajo integra tres elementos</p>
+        <div class="enfoque-grid">
+          <div class="enfoque-item">
+            <h3>Evidencia científica</h3>
+            <p>Formación en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres y enfoques respaldados por la investigación.</p>
+          </div>
+          <div class="enfoque-item">
+            <h3>Criterio clínico</h3>
+            <p>Cada proceso se adapta a ti: no aplico la misma receta a todas las personas.</p>
+          </div>
+          <div class="enfoque-item">
+            <h3>Humanidad</h3>
+            <p>Un espacio de confianza donde puedes hablar con honestidad, a tu ritmo.</p>
+          </div>
         </div>
-        <a href="terapia.html" class="servicio-link">Conocer terapia individual →</a>
+        <p class="enfoque-promesa">Para que puedas <em>vivir con más paz y estabilidad.</em></p>
       </div>
+      <div class="enfoque-accion"><a href="terapia.html" class="btn-primary">Conocer más →</a></div>
     </div>
   </section>
 
