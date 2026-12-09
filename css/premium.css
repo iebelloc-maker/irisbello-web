@@ -29,8 +29,6 @@
   background: #142C4B !important; color: #fff !important; border-color: #142C4B !important;
 }
 
-/* MEJORA 9 · Sin palabras gigantes de fondo ("Terapia", "FAQ", "Contacto"...) */
-.hero::before, .cierre::before { content: none !important; display: none !important; }
 
 /* MEJORA 10 · Botón flotante de WhatsApp en azul marino, más discreto */
 .wa-fab {
