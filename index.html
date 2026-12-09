@@ -1180,6 +1180,19 @@
     @media (max-width: 768px) { .ocurre-cierre { min-height: 480px; padding: 32px 24px 36px; } }
 
   </style>
+  <style id="mejora-6">
+    /* MEJORA 6 · Inicio: foto grande vertical en "Soy la Dra." */
+    .conoceme-bridge-left { align-items: center; gap: 64px; width: 100%; }
+    .conoceme-foto { width: 380px; height: 480px; border-radius: 0; border: none; border-top: 3px solid var(--rosa-antiguo); }
+    .conoceme-foto img { object-position: center 20%; }
+    @media (max-width: 900px) {
+      .conoceme-bridge-left { flex-direction: column; align-items: flex-start; gap: 32px; }
+      .conoceme-bridge-inner { align-items: stretch; text-align: left; }
+      .conoceme-foto { width: 100%; height: 110vw; max-height: 520px; }
+      .conoceme-bridge-left .bridge-body, .conoceme-bridge-left .bridge-sub { text-align: left; }
+    }
+
+  </style>
 </head>
 <body>
 
