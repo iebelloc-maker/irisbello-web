@@ -183,6 +183,11 @@
   </style>
   <link rel="stylesheet" href="/css/menu-footer.css?v=1">
   <link rel="stylesheet" href="/css/premium.css?v=2">
+<!-- TIPOGRAFÍA UNIFICADA (referencia: Conóceme): texto 17px, etiquetas 13px, notas 15px -->
+<style>
+.cats .cat-item, .sb-section .sb-label, .articulo-hero .articulo-meta, .articulo-main .articulo-volver, .aviso .aviso-fecha, .ultimo-meta, .aviso .aviso-texto, .aviso a { font-size: 13px; }
+.articulo-body p, .articulo-body li, .articulo-body a, .articulo-hero .articulo-extracto, .articulo-cta p { font-size: 17px; }
+</style>
 </head>
 <body>
 
@@ -458,7 +463,7 @@
             '<span class="aviso-tipo">' + (fm.tipo || 'Aviso') + '</span>' +
             '<p class="aviso-titulo">' + (fm.title || '') + '</p>' +
             (fm.texto ? '<p class="aviso-texto">' + fm.texto + '</p>' : '') +
-            (fm.enlace ? '<a href="' + fm.enlace + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.6rem;font-family:Jost,sans-serif;font-size:0.75rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--rosa-antiguo);text-decoration:none;border-bottom:1px solid var(--rosa-antiguo);padding-bottom:2px;">Reservar lugar →</a>' : '') +
+            (fm.enlace ? '<a href="' + fm.enlace + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.6rem;font-family:Jost,sans-serif;font-size:13px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--rosa-antiguo);text-decoration:none;border-bottom:1px solid var(--rosa-antiguo);padding-bottom:2px;">Reservar lugar →</a>' : '') +
             '<p class="aviso-fecha">' + fechaEs(fm.date) + '</p>' +
             '</div>';
         });
