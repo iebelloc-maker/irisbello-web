@@ -838,6 +838,8 @@
     @media (min-width: 900px) {
       .formacion-left { position: sticky; top: 120px; }
     }
+    .formacion-foto { display: block; width: 100%; max-width: 380px; height: auto; margin-top: 2rem; border-radius: 4px; aspect-ratio: 900 / 1111; object-fit: cover; }
+    @media (max-width: 900px) { .formacion-foto { max-width: 100%; aspect-ratio: 4 / 4.2; object-position: center 20%; } }
     .credenciales { gap: 0; }
     .credencial-grupo {
       display: flex; align-items: center; gap: 0.8rem;
@@ -1030,6 +1032,7 @@
         <p>
           Llevo más de 15 años acompañando a personas como psicóloga clínica en República Dominicana y España. También doy clases en Unibe en personalidad, salud y evaluación psicológica, y soy investigadora. Cada persona con la que me cruzo, paciente o estudiante, me enseña algo nuevo.
         </p>
+        <img src="images/iris_bello_conferencia.jpg" alt="Dra. Iris Bello Castillo dando una charla" class="formacion-foto" width="900" height="1111" loading="lazy">
       </div>
 
       <div class="credenciales reveal" style="transition-delay:0.1s;">
