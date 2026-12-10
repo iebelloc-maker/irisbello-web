@@ -1728,7 +1728,9 @@
 .esp-seccion { background: #F5F6F8; box-shadow: 0 0 0 100vmax #F5F6F8; clip-path: inset(0 -100vmax); }
 .esp-label { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ambar-dorado); margin-bottom: 20px; display: block; }
 .esp-h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--azul-tinta); font-weight: 400; line-height: 1.2; margin-bottom: 16px; }
-.esp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+.esp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+@media (max-width: 1100px) { .esp-grid { grid-template-columns: 1fr 1fr; } }
+.esp-tag { display: none; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #B5707A; margin-bottom: 8px; }
 .esp-card { background: #fff; border-top: 2px solid #C4963A; border-radius: 2px; padding: 28px 28px 24px; }
 .esp-card h3 { font-family: 'DM Serif Display', serif; font-size: 1.3rem; color: #142C4B; font-weight: 400; margin: 0 0 10px; }
 .esp-card p { font-size: 1rem; color: #4a5568; line-height: 1.7; margin: 0; }
@@ -1903,36 +1905,53 @@
   <p class="seccion-nueva-intro">No necesitas llegar con todo ordenado ni con un diagnóstico. Te acompaño a comprenderlo.</p>
 
   <div class="esp-grid">
-      <div class="esp-card">
+      <div class="esp-card esp-principal">
+        <span class="esp-tag">Especialidad</span>
         <h3>Trauma</h3>
         <p>Algo que pasó hace tiempo y todavía se nota en tu cuerpo, en cómo reaccionas y en cómo te vinculas.</p>
         <p class="esp-dx"><strong>Incluye:</strong> TEPT, TEPT complejo (TEPT-C), trastorno de adaptación y trastornos disociativos: trastorno disociativo de identidad, despersonalización, desrealización.</p>
       </div>
-      <div class="esp-card">
+      <div class="esp-card esp-principal">
+        <span class="esp-tag">Especialidad</span>
         <h3>Apego y relaciones</h3>
         <p>Te cuesta confiar, te pierdes en la otra persona o acabas una y otra vez en relaciones que te hacen daño.</p>
         <p class="esp-dx"><strong>Incluye:</strong> Dependencia emocional, conflictos de pareja y familiares, patrones que se repiten en tus vínculos.</p>
       </div>
-      <div class="esp-card">
+      <div class="esp-card esp-principal">
+        <span class="esp-tag">Especialidad</span>
         <h3>Emociones intensas y personalidad</h3>
         <p>Lo que sientes llega muy fuerte y muy rápido, y luego cuesta volver a la calma.</p>
         <p class="esp-dx"><strong>Incluye:</strong> Trastorno límite de la personalidad (TLP), trastorno narcisista, dependiente, evitativo y otros trastornos de personalidad.</p>
       </div>
-      <div class="esp-card">
+      <div class="esp-card esp-principal">
+        <span class="esp-tag">Especialidad</span>
         <h3>Cuerpo y salud</h3>
         <p>Dolores o malestares sin una causa médica clara, o una enfermedad crónica que te ha cambiado la vida.</p>
         <p class="esp-dx"><strong>Incluye:</strong> Síntomas somáticos (malestares sin causa orgánica), dolor crónico y el impacto emocional de una enfermedad.</p>
       </div>
-  </div>
-
-  <div class="section-label esp-label esp-label-tamb">También acompaño</div>
-  <div class="esp-tamb">
-      <div class="esp-t"><strong>Ansiedad</strong><span>Ansiedad generalizada, pánico, fobias, ansiedad social</span></div>
-      <div class="esp-t"><strong>TOC</strong><span>Trastorno obsesivo-compulsivo, pensamientos intrusivos, rumiación, compulsiones</span></div>
-      <div class="esp-t"><strong>Estado de ánimo</strong><span>Depresión, trastorno bipolar, tristeza persistente</span></div>
-      <div class="esp-t"><strong>Autoestima y mundo interno</strong><span>Una voz interna muy dura o una culpa que no se va</span></div>
-      <div class="esp-t"><strong>Trabajo y liderazgo</strong><span>Estrés, agotamiento, conflictos de autoridad</span></div>
-      <div class="esp-t"><strong>Momentos de cambio</strong><span>Una separación, la llegada de un hijo, mudarte de país</span></div>
+      <div class="esp-card">
+        <h3>Ansiedad y TOC</h3>
+        <p>Preocupación que no se apaga, miedos que te frenan o pensamientos que vuelven una y otra vez.</p>
+        <p class="esp-dx"><strong>Incluye:</strong> Ansiedad generalizada, pánico, fobias, ansiedad social, trastorno obsesivo-compulsivo (TOC), pensamientos intrusivos, rumiación, compulsiones.</p>
+      </div>
+      <div class="esp-card">
+        <h3>Estado de ánimo</h3>
+        <p>Cuando la tristeza o el desánimo se quedan, o tu ánimo sube y baja sin que puedas controlarlo.</p>
+        <p class="esp-dx"><strong>Incluye:</strong> Depresión, trastorno bipolar, tristeza persistente.</p>
+      </div>
+      <div class="esp-card">
+        <h3>Autoestima y mundo interno</h3>
+        <p>Una voz interna muy dura, una culpa que no se va o la sensación de no estar a gusto con quien eres.</p>
+      </div>
+      <div class="esp-card">
+        <h3>Trabajo y liderazgo</h3>
+        <p>Cuando lo que construiste profesionalmente empieza a cobrarte un precio personal.</p>
+        <p class="esp-dx"><strong>Incluye:</strong> Estrés laboral, agotamiento, conflictos de autoridad.</p>
+      </div>
+      <div class="esp-card">
+        <h3>Momentos de cambio</h3>
+        <p>Una separación, la llegada de un hijo, mudarte de país o una etapa nueva que te desordena por dentro.</p>
+      </div>
   </div>
 
   <p class="esp-nota">¿No ves lo tuyo aquí? <a href="https://wa.me/18098481234" target="_blank">Escríbeme igual →</a></p>
