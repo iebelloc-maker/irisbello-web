@@ -19,22 +19,14 @@ nav {
   border-bottom: 1px solid rgba(196, 150, 58, 0.2);
 }
 .nav-logo {
-  font-family: 'DM Serif Display', serif;
-  font-size: 0.9rem;
-  letter-spacing: 0.02em;
-  color: var(--azul-tinta);
-  text-decoration: none;
-  line-height: 1.3;
-}
-.nav-logo span {
   display: block;
-  font-family: 'Jost', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--rosa-antiguo);
-  margin-top: 2px;
+  line-height: 0;
+  text-decoration: none;
+}
+.nav-logo img {
+  display: block;
+  height: 50px;
+  width: auto;
 }
 .nav-links {
   display: flex;
@@ -378,7 +370,10 @@ footer {
 
 @media (max-width: 768px) {
   nav {
-    padding: 1rem 1.5rem;
+    padding: 0.85rem 1.5rem;
+  }
+  .nav-logo img {
+    height: 40px;
   }
   .nav-links {
     display: none;
