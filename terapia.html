@@ -1792,6 +1792,11 @@
 <style>
 .hero-sub, .meta-item .meta-val, .seccion-nueva-intro, .esp-card p, .esp-cta p, .proceso-paso-nuevo p, .rol-texto-nuevo p, .hon-card .hon-texto { font-size: 17px; }
 .esp-card p.esp-dx { font-size: 15px; }
+/* Hero escritorio: menos espacio vacío y caja de datos alineada con el texto */
+@media (min-width: 1025px) {
+  .hero.hero-fullvh { height: auto !important; min-height: 0; padding: 6.5rem 4rem 7rem; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 4rem; align-items: center; }
+  .hero.hero-fullvh .hero-right { max-width: 380px; }
+}
 </style>
 </head>
 <body>
