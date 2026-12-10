@@ -1,0 +1,19 @@
+/* LETRA DE TÍTULOS: Cormorant Garamond (alojada en /css/fonts).
+   size-adjust la agranda un poco para que tenga el mismo tamaño visual que la letra anterior.
+   El rango de peso 600-700 hace que los títulos se vean siempre en semibold. */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('/css/fonts/cormorant-garamond.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  size-adjust: 112%;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('/css/fonts/cormorant-garamond-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 600 700;
+  font-display: swap;
+  size-adjust: 112%;
+}
