@@ -620,6 +620,17 @@
       filter: grayscale(20%);
     }
 
+    .lugar-foto {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+    }
+    .lugar-foto + .lugar-mapa { height: 260px; }
+
     /* ── Colaboraciones ───────────────────────────────────── */
     .section-colabs {
       padding: 7rem 4rem;
@@ -910,6 +921,7 @@
       </div>
 
       <div class="reveal" style="transition-delay:0.1s;">
+        <img src="images/centro_continuum_escalera.jpg" alt="Escalera con plantas en Centro Continuum, Los Prados, Santo Domingo" class="lugar-foto" width="900" height="675" loading="lazy">
         <iframe
           class="lugar-mapa"
           src="https://www.google.com/maps?q=C+Rafael+Abreu+Licairac+256,+Los+Prados,+Distrito+Nacional,+Santo+Domingo,+República+Dominicana&output=embed"
