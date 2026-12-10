@@ -1792,6 +1792,16 @@
   .hero.hero-fullvh { height: auto !important; min-height: 0; padding: 6.5rem 4rem 7rem; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 4rem; align-items: center; }
   .hero.hero-fullvh .hero-right { max-width: 380px; }
 }
+/* ── Foto del consultorio en "Cómo suele ser el proceso" ── */
+.proceso-con-foto { grid-template-columns: 1fr 1fr; gap: 0; align-items: stretch; }
+.proceso-con-foto .proceso-paso-nuevo { order: 1; display: flex; flex-direction: column; justify-content: center; padding: 48px; }
+.proceso-foto { order: 2; margin: 0; min-height: 360px; overflow: hidden; }
+.proceso-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% 60%; }
+@media (max-width: 768px) {
+  .proceso-con-foto { grid-template-columns: 1fr; }
+  .proceso-foto { order: 0; min-height: 0; aspect-ratio: 4 / 3; }
+  .proceso-con-foto .proceso-paso-nuevo { padding: 32px 24px; }
+}
 </style>
 </head>
 <body>
@@ -1941,7 +1951,10 @@
   <div class="section-label" style="font-size:13px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--ambar-dorado);margin-bottom:20px;display:block;">Cómo suele ser el proceso</div>
   <h2 class="reveal">Empezamos por lo que estás viviendo hoy.</h2>
 
-  <div class="proceso-grid-nueva reveal" style="grid-template-columns:1fr;">
+  <div class="proceso-grid-nueva proceso-con-foto reveal">
+    <figure class="proceso-foto">
+      <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
+    </figure>
     <div class="proceso-paso-nuevo">
       <p style="font-size:17px;color:var(--texto-medio);line-height:1.85;margin-bottom:1.2rem;">En la primera sesión hablamos de lo que te trae a consulta y de lo que te gustaría que cambiara. Puedes empezar por donde te resulte más cómodo. A partir de ahí, vamos definiendo qué trabajar y revisamos cómo se van notando los cambios fuera de consulta.</p>
       <p style="font-size:17px;color:var(--texto-medio);line-height:1.85;">Cuando esos cambios se sostienen y tus objetivos se han ido cumpliendo, hablamos de cómo cerrar el proceso.</p>
