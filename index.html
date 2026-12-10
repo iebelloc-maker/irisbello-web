@@ -1245,6 +1245,33 @@
   .cred-label { font-size: 13px; line-height: 1.45; text-align: left; }
 }
 </style>
+<!-- HERO v2 · Inicio: azul sólido a la izquierda con borde suave, foto a la derecha sin velo, credenciales en franja clara, botón más discreto -->
+<style id="hero-v2">
+.hero, .hero.hero-fullvh { background: var(--azul-tinta); min-height: max(560px, calc(100vh - 80px - 124px)); }
+.hero .btn-primary { padding: 13px 26px; font-size: 12px; gap: 9px; }
+.hero .btn-primary svg { width: 14px; height: 14px; }
+@media (min-width: 769px) {
+  .hero-foto-flotante { left: 38%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 9%); mask-image: linear-gradient(90deg, transparent 0, #000 9%); }
+  .hero-foto-flotante::before { background: none; }
+  .hero-foto-flotante img { object-position: 50% 22%; }
+  .hero-content { max-width: 600px; padding: 0 0 0 7%; }
+}
+@media (min-width: 1000px) { .hero-foto-flotante { left: max(38%, 560px); } }
+@media (min-width: 769px) and (max-width: 999px) { .hero-foto-flotante { left: 50%; } .hero-content { max-width: 50%; padding-right: 24px; } }
+/* Credenciales: franja clara propia */
+.credenciales.credenciales-banda { background: #F5F6F8; backdrop-filter: none; -webkit-backdrop-filter: none; border-top: none; border-bottom: 1px solid rgba(196,150,58,0.25); padding: 30px 48px; }
+.credenciales-banda .cred-item { border-right: 1px solid rgba(196,150,58,0.35); }
+.credenciales-banda .cred-item:last-child { border-right: none; }
+.credenciales-banda .cred-num { font-size: 40px; color: var(--ambar-dorado); font-weight: 600; }
+.credenciales-banda .cred-label { color: var(--azul-tinta); }
+@media (max-width: 768px) {
+  .hero, .hero.hero-fullvh { min-height: 0; }
+  .hero .btn-primary { padding: 14px 24px; }
+  .credenciales.credenciales-banda { padding: 8px 24px 12px; background: #F5F6F8; }
+  .credenciales-banda .cred-item, .credenciales-banda .cred-item:first-child, .credenciales-banda .cred-item:last-child { border-right: none; border-bottom: 1px solid rgba(196,150,58,0.3); }
+  .credenciales-banda .cred-item:last-child { border-bottom: none; }
+}
+</style>
 </head>
 <body>
 
@@ -1317,22 +1344,23 @@
         </div>
       </div>
     </div>
-    <!-- Credenciales dentro del hero -->
-    <div class="credenciales">
-      <div class="cred-item">
-        <div class="cred-num">+15</div>
-        <div class="cred-label">Años de práctica clínica<br>en RD y España</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-num">PhD</div>
-        <div class="cred-label">Doctora en<br>Psicología Clínica</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-num" style="font-size:36px;line-height:1;">MBT</div>
-        <div class="cred-label">Anna Freud Centre<br>Londres</div>
-      </div>
-    </div>
   </section>
+
+  <!-- Credenciales: franja clara propia, debajo del hero -->
+  <div class="credenciales credenciales-banda">
+    <div class="cred-item">
+      <div class="cred-num">+15</div>
+      <div class="cred-label">Años de práctica clínica<br>en RD y España</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-num">PhD</div>
+      <div class="cred-label">Doctora en<br>Psicología Clínica</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-num">MBT</div>
+      <div class="cred-label">Anna Freud Centre<br>Londres</div>
+    </div>
+  </div>
 
 
   <!-- Lo que ocurre -->
