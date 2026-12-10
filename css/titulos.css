@@ -17,3 +17,6 @@
   font-display: swap;
   size-adjust: 112%;
 }
+
+/* Números alineados (Cormorant usa por defecto números "de texto", que bajan de la línea: +15 se veía desigual). */
+* { font-variant-numeric: lining-nums; }
