@@ -77,6 +77,8 @@
         "@type": "MedicalBusiness",
         "@id": "https://irisbello.com/#negocio",
         "name": "Dra. Iris Bello · Psicóloga Clínica",
+        "hasMap": "https://share.google/eB8hnZWkSeQZDmgD2",
+        "sameAs": ["https://share.google/eB8hnZWkSeQZDmgD2", "https://www.instagram.com/drairisbello/", "https://www.linkedin.com/in/drairisbello"],
         "url": "https://irisbello.com",
         "image": "https://irisbello.com/images/iris_bello_psicologa.jpg",
         "telephone": "+18098481234",
@@ -123,6 +125,8 @@
   }
   </script>
 
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/images/iris_bello_psicologa_hero-640.webp 640w, /images/iris_bello_psicologa_hero-900.webp 900w, /images/iris_bello_psicologa_hero-1136.webp 1136w" imagesizes="(max-width: 768px) 130vw, 81vw" fetchpriority="high">
+  <link rel="preload" href="/css/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://fonts.gstatic.com/s/jost/v18/92zPtBhPNqw79Ij1E865zBUv7myjJAVGPokMmuTl.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1248,6 +1252,7 @@
 </style>
 <!-- HERO v2 · Inicio: foto más a la derecha con el mismo degradado; en móvil credenciales en franja clara; botón más discreto -->
 <style id="hero-v2">
+.hero-foto-flotante picture { display: contents; }
 .hero .btn-primary { padding: 13px 26px; font-size: 12px; gap: 9px; }
 .hero .btn-primary svg { width: 14px; height: 14px; }
 @media (min-width: 769px) {
@@ -1340,7 +1345,7 @@
   <!-- Hero -->
   <section class="hero hero-fullvh">
     <div class="hero-foto-flotante">
-      <img src="images/iris_bello_psicologa_hero.jpg?v=2" alt="Dra. Iris Bello, psicóloga clínica en Santo Domingo, sentada con blusa verde y la mano en el mentón" width="1136" height="847" />
+      <picture><source type="image/webp" srcset="/images/iris_bello_psicologa_hero-640.webp 640w, /images/iris_bello_psicologa_hero-900.webp 900w, /images/iris_bello_psicologa_hero-1136.webp 1136w" sizes="(max-width: 768px) 130vw, 81vw"><img src="/images/iris_bello_psicologa_hero.jpg?v=2" alt="Dra. Iris Bello, psicóloga clínica en Santo Domingo, sentada con blusa verde y la mano en el mentón" width="1136" height="847" fetchpriority="high" /></picture>
     </div>
     <div class="hero-main">
       <div class="hero-content">
@@ -1472,7 +1477,7 @@
     <div class="conoceme-bridge-inner">
       <div class="conoceme-bridge-left">
         <div class="conoceme-foto">
-          <img src="images/iris_bello_psicologa_clinica.jpg?v=2" alt="Dra. Iris Bello, psicóloga clínica en Santo Domingo" />
+          <img src="images/iris_bello_psicologa_clinica.jpg?v=2" alt="Dra. Iris Bello, psicóloga clínica en Santo Domingo" loading="lazy" decoding="async" />
         </div>
         <div class="conoceme-bridge-texto">
           <h2>Soy la Dra. Iris Bello.</h2>
@@ -1498,7 +1503,7 @@
 
   <!-- Instagram feed -->
   <div class="ig-feed-wrapper" style="padding: 2rem 0; width: 100%; overflow: hidden;">
-    <iframe src="https://snapwidget.com/embed/1121366" class="snapwidget-widget" allowtransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:100%; height:300px;" title="Posts from Instagram"></iframe>
+    <iframe src="https://snapwidget.com/embed/1121366" loading="lazy" class="snapwidget-widget" allowtransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:100%; height:300px;" title="Posts from Instagram"></iframe>
   </div>
 
 </main>
@@ -1552,6 +1557,7 @@
         <li><a href="/contacto.html">Contacto</a></li>
         <li><a href="/colaboraciones.html">Colaboraciones</a></li>
         <li><a href="https://wa.me/18098481234" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://share.google/eB8hnZWkSeQZDmgD2" target="_blank" rel="noopener">Google Maps</a></li>
       </ul>
     </div>
 
