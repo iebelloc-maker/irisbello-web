@@ -5,6 +5,7 @@ tema: patrones relacionales, regulacion, malestar
 extracto: Decir que no a tu familia y sentirte culpable no te hace mala hija. La Dra. Iris Bello, psicóloga clínica en Santo Domingo, te explica de dónde viene esa culpa y qué hacer con ella.
 keywords: como poner limites con mi familia, culpa por poner limites, me siento culpable con mi mama, limites con la familia sin sentir culpa, psicologa clinica Santo Domingo, diferenciacion familiar
 imagen: /images/blog/poner-limites-familia-sin-culpa.jpg
+titulo_seo: 'Cómo poner límites a tu familia sin culpa · Dra. Iris Bello'
 ---
 
 Cuando escuchamos hablar de relación y patrones relacionales, pensamos directamente en pareja, pero va mucho más allá. Hoy hablemos de esos primeros vínculos. Hola mamá, hola papá, hola hermanos, hola abuelos, hola hijos, hola familia.
