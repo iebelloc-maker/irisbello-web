@@ -1794,15 +1794,15 @@
 }
 /* ── Foto del consultorio en "Mi rol en todo esto" ── */
 .rol-con-foto { padding: 96px 0; }
-.rol-con-foto .rol-inner-nuevo { grid-template-columns: 5fr 7fr; gap: 72px; align-items: start; }
-.rol-con-foto .rol-foto { margin: 0; }
-.rol-con-foto .rol-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 60%; }
+.rol-con-foto .rol-inner-nuevo { grid-template-columns: 5fr 7fr; gap: 56px; align-items: stretch; }
+.rol-con-foto .rol-foto { margin: 0; position: relative; min-height: 420px; }
+.rol-con-foto .rol-foto img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 58% 70%; }
 .rol-con-foto .rol-label-nuevo { margin-bottom: 24px; }
 .rol-con-foto .rol-texto-nuevo { max-width: 560px; }
 @media (max-width: 900px) {
   .rol-con-foto { padding: 64px 0; }
   .rol-con-foto .rol-inner-nuevo { grid-template-columns: 1fr; gap: 40px; padding: 0 24px; }
-  .rol-con-foto .rol-foto img { aspect-ratio: 4 / 3; }
+  .rol-con-foto .rol-foto { min-height: 0; aspect-ratio: 4 / 3; }
 }
 </style>
 </head>
