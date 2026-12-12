@@ -8,6 +8,7 @@
     gtag('js', new Date());
     gtag('config', 'G-PWQ86F86NR');
   </script>
+  <script src="/js/medicion.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index, follow">
@@ -16,13 +17,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-  <title>{{ title }} · Dra. Iris Bello Castillo · Psicóloga Clínica</title>
+  <title>{% if titulo_seo %}{{ titulo_seo }}{% else %}{{ title }} · Dra. Iris Bello · Psicóloga Clínica{% endif %}</title>
   <meta name="description" content="{{ extracto }}">
   {% if keywords %}
   <meta name="keywords" content="{{ keywords }}">
   {% endif %}
   <link rel="canonical" href="https://irisbello.com/blog/{{ page.fileSlug }}/">
-  <meta property="og:title" content="{{ title }} · Dra. Iris Bello Castillo">
+  <meta property="og:title" content="{{ title }} · Dra. Iris Bello">
   <meta property="og:description" content="{{ extracto }}">
   {% if imagen %}
   <meta property="og:image" content="https://irisbello.com{{ imagen }}">
@@ -32,9 +33,9 @@
   <meta property="og:url" content="https://irisbello.com/blog/{{ page.fileSlug }}/">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="es_DO">
-  <meta property="og:site_name" content="Dra. Iris Bello Castillo">
+  <meta property="og:site_name" content="Dra. Iris Bello">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ title }} · Dra. Iris Bello Castillo">
+  <meta name="twitter:title" content="{{ title }} · Dra. Iris Bello">
   <meta name="twitter:description" content="{{ extracto }}">
   {% if imagen %}
   <meta name="twitter:image" content="https://irisbello.com{{ imagen }}">
@@ -60,8 +61,8 @@
     "description": "{{ extracto }}",
     "datePublished": "{{ date }}",
     "url": "https://irisbello.com/blog/{{ page.fileSlug }}/",
-    "author": {"@type": "Person", "name": "Dra. Iris Bello Castillo", "@id": "https://irisbello.com/#persona"},
-    "publisher": {"@type": "Organization", "name": "Dra. Iris Bello Castillo", "@id": "https://irisbello.com/#negocio"}
+    "author": {"@type": "Person", "name": "Dra. Iris Bello", "@id": "https://irisbello.com/#persona"},
+    "publisher": {"@type": "Organization", "name": "Dra. Iris Bello", "@id": "https://irisbello.com/#negocio"}
   }
   </script>
   <link rel="preload" href="https://fonts.gstatic.com/s/jost/v18/92zPtBhPNqw79Ij1E865zBUv7myjJAVGPokMmuTl.woff2" as="font" type="font/woff2" crossorigin>
@@ -121,7 +122,7 @@
     .articulo-meta { font-size: 0.78rem; color: rgba(255,255,255,0.35); font-family: 'Jost', sans-serif; }
     .articulo-layout { display: grid; grid-template-columns: 1fr 300px; gap: 0; max-width: 100%; }
     .articulo-main { padding: 3rem 4rem; border-right: 1px solid rgba(20, 44, 75,0.08); }
-    .articulo-img { width: 100%; max-height: 420px; object-fit: cover; display: block; margin-bottom: 2rem; }
+    .articulo-img { width: 100%; height: auto; max-height: 420px; object-fit: cover; display: block; margin-bottom: 2rem; }
     .articulo-volver { display: inline-block; margin-bottom: 2rem; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rosa-antiguo); text-decoration: none; border-bottom: 1px solid var(--rosa-antiguo); padding-bottom: 2px; font-family: 'Jost', sans-serif; }
     .articulo-body p { margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.85; color: var(--texto-medio); }
     .articulo-body h2 { font-size: 1.5rem; margin: 2.5rem 0 1rem; color: var(--azul-tinta); }
@@ -183,7 +184,7 @@
     }
   </style>
   <link rel="stylesheet" href="/css/menu-footer.css?v=3">
-  <link rel="stylesheet" href="/css/premium.css?v=2">
+  <link rel="stylesheet" href="/css/premium.css?v=3">
 <!-- TIPOGRAFÍA UNIFICADA (referencia: Conóceme): texto 17px, etiquetas 13px, notas 15px -->
 <style>
 .cats .cat-item, .sb-section .sb-label, .articulo-hero .articulo-meta, .articulo-main .articulo-volver, .aviso .aviso-fecha, .ultimo-meta, .aviso .aviso-texto, .aviso a { font-size: 13px; }
@@ -195,7 +196,7 @@
 <!-- MENÚ: es igual en todas las páginas. Si lo cambia aquí, cámbielo en todas (y en _includes/articulo.njk). -->
 <nav>
   <a href="/" class="nav-logo">
-    <img src="/images/logo-iris-bello.svg" alt="Dra. Iris Bello Castillo · Psicóloga Clínica" width="188" height="50">
+    <img src="/images/logo-iris-bello.svg" alt="Dra. Iris Bello · Psicóloga Clínica" width="188" height="50">
   </a>
   <ul class="nav-links">
     <li><a href="/terapia.html">Terapia individual</a></li>
@@ -232,12 +233,12 @@
     <span class="articulo-tema">{{ tema }}</span>
     <h1 class="articulo-titulo">{{ title }}</h1>
     {% if extracto %}<p class="articulo-extracto">{{ extracto }}</p>{% endif %}
-    <span class="articulo-meta">{{ date | fechaEs }} · Dra. Iris Bello Castillo</span>
+    <span class="articulo-meta">{{ date | fechaEs }} · Dra. Iris Bello</span>
   </div>
 
   <div class="articulo-layout">
     <div class="articulo-main">
-      {% if imagen %}<img src="{{ imagen }}" alt="{{ title }}" class="articulo-img">{% endif %}
+      {% if imagen %}<img src="{{ imagen }}" alt="{{ title }}" class="articulo-img"{{ imagen | medidas | safe }}>{% endif %}
       <a href="/blog.html" class="articulo-volver">← Volver al blog</a>
       <div class="articulo-body">
         {{ content | safe }}
@@ -288,7 +289,7 @@
   <div class="footer-grid">
 
     <div class="footer-brand">
-      <div class="logo-name">Dra. Iris Bello Castillo</div>
+      <div class="logo-name">Dra. Iris Bello</div>
       <span class="logo-title">Psicóloga Clínica · Santo Domingo y online</span>
       <p>Especializada en trauma, ansiedad, depresión, apego y relaciones. Más de 15 años de experiencia en RD y España.</p>
       <div class="footer-social">
@@ -328,12 +329,13 @@
         <li><a href="/contacto.html">Contacto</a></li>
         <li><a href="/colaboraciones.html">Colaboraciones</a></li>
         <li><a href="https://wa.me/18098481234" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://share.google/eB8hnZWkSeQZDmgD2" target="_blank" rel="noopener">Google Maps</a></li>
       </ul>
     </div>
 
   </div>
   <div class="footer-bottom">
-    <span>© 2026 Dra. Iris Bello Castillo</span>
+    <span>© 2026 Dra. Iris Bello · <a href="/privacidad.html">Privacidad</a></span>
     <a href="/">irisbello.com</a>
   </div>
 </footer>
