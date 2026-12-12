@@ -40,3 +40,7 @@
 .wa-fab svg { width: 24px; height: 24px; }
 .wa-fab:hover { background: #B5707A !important; border-color: #B5707A; box-shadow: 0 8px 22px rgba(20,44,75,0.32) !important; transform: translateY(-2px) !important; }
 .wa-card::before { background: #B5707A !important; }
+
+/* SIN ETIQUETAS DORADAS (dic 12) · Se quitan las etiquetas pequeñas en mayúsculas sobre los títulos.
+   Se mantienen las de grupos del FAQ. Para volver atrás, borrar este bloque. */
+.section-label:not(.faq-grupo-label), .hon-label, .wa-card-label, .enfoque-sub { display: none !important; }
