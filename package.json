@@ -1,7 +1,7 @@
 {
   "name": "irisbello-web",
   "version": "1.0.0",
-  "description": "Sitio web Dra. Iris Bello Castillo",
+  "description": "Sitio web Dra. Iris Bello",
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve"
