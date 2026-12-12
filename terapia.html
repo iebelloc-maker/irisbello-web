@@ -1792,6 +1792,18 @@
   .hero.hero-fullvh { height: auto !important; min-height: 0; padding: 6.5rem 4rem 7rem; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 4rem; align-items: center; }
   .hero.hero-fullvh .hero-right { max-width: 380px; }
 }
+/* ── Foto del consultorio en "Mi rol en todo esto" ── */
+.rol-con-foto { padding: 96px 0; }
+.rol-con-foto .rol-inner-nuevo { grid-template-columns: 5fr 7fr; gap: 56px; align-items: stretch; }
+.rol-con-foto .rol-foto { margin: 0; position: relative; min-height: 420px; }
+.rol-con-foto .rol-foto img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 58% 70%; }
+.rol-con-foto .rol-label-nuevo { margin-bottom: 24px; }
+.rol-con-foto .rol-texto-nuevo { max-width: 560px; }
+@media (max-width: 900px) {
+  .rol-con-foto { padding: 64px 0; }
+  .rol-con-foto .rol-inner-nuevo { grid-template-columns: 1fr; gap: 40px; padding: 0 24px; }
+  .rol-con-foto .rol-foto { min-height: 0; aspect-ratio: 4 / 3; }
+}
 </style>
 </head>
 <body>
@@ -1960,14 +1972,19 @@
 
 
 <!-- ── MI ROL EN TODO ESTO ── -->
-<div class="rol-wrap-nuevo">
+<div class="rol-wrap-nuevo rol-con-foto">
   <div class="rol-inner-nuevo reveal">
-    <div class="rol-label-nuevo">Mi rol<br>en todo esto</div>
+    <figure class="rol-foto">
+      <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
+    </figure>
+    <div class="rol-cuerpo">
+    <div class="rol-label-nuevo">Mi rol en todo esto</div>
     <div class="rol-texto-nuevo" style="max-width:600px;">
       <p>Mi papel es escucharte, entender qué estás viviendo y ayudarte a encontrar maneras de sentirte mejor y afrontar aquello que hoy te resulta difícil.</p>
       <p>Por ejemplo, dos personas pueden experimentar ansiedad y necesitar cosas diferentes. Por eso, antes de decidir cómo abordarla, me importa conocer cuándo aparece, qué la desencadena y cómo está afectando tu vida. No se trata de aplicar las mismas herramientas a todo el mundo, sino de encontrar las que tengan sentido para ti y te permitan recuperar tranquilidad y bienestar.</p>
       <p>Mi enfoque es integrador y se apoya en evidencia científica. Me he formado en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres, además de EMDR, TCA, DBT y TCC. Voy eligiendo las herramientas según lo que necesites y lo que vayamos viendo en consulta. La idea es que puedas comprender mejor lo que te pasa, aprender a manejar lo que hoy te resulta difícil y sentirte más en paz contigo y con los demás.</p>
       <p>Quiero que te sientas en confianza conmigo. Voy a escucharte sin juzgarte.</p>
+    </div>
     </div>
   </div>
 </div>
