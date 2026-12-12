@@ -40,3 +40,14 @@
 .wa-fab svg { width: 24px; height: 24px; }
 .wa-fab:hover { background: #B5707A !important; border-color: #B5707A; box-shadow: 0 8px 22px rgba(20,44,75,0.32) !important; transform: translateY(-2px) !important; }
 .wa-card::before { background: #B5707A !important; }
+
+/* SIN ANIMACIONES (dic 12) · El contenido aparece directamente, sin subir ni aparecer al hacer scroll */
+.reveal, .reveal.visible { opacity: 1 !important; transform: none !important; transition: none !important; }
+*, *::before, *::after { animation-duration: 0s !important; animation-delay: 0s !important; }
+
+/* BOTONES EN LETRA NORMAL (dic 12) · Sin mayúsculas ni flecha, para que no parezca plantilla */
+.btn-primary, .btn-primary-white, .btn-cta, .btn-wa, .wa-btn, .espejo-cta,
+.btn-hero, .btn-resultado-taller, .articulo-cta-btn,
+.btn-secondary, .servicio-link, .btn-outline, .espejo-siguiente a {
+  text-transform: none !important; letter-spacing: 0.02em !important; font-size: 15px !important;
+}
