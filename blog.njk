@@ -402,7 +402,7 @@ eleventyExcludeFromCollections: true
   }
   </script>
   <link rel="stylesheet" href="/css/menu-footer.css?v=3">
-  <link rel="stylesheet" href="/css/premium.css?v=3">
+  <link rel="stylesheet" href="/css/premium.css?v=2">
 <!-- TIPOGRAFÍA UNIFICADA (referencia: Conóceme): texto 17px, etiquetas 13px, notas 15px -->
 <style>
 .blog-filtros .filtro, .blog-card-body .blog-card-tema, .blog-card-meta span { font-size: 13px; }
@@ -489,7 +489,7 @@ eleventyExcludeFromCollections: true
           <span class="blog-card-tema">{{ post.data.tema }}</span>
           <h2 class="blog-card-titulo">{{ post.data.title }}</h2>
           <p class="blog-card-extracto">{{ post.data.extracto }}</p>
-          <div class="blog-card-meta"><span>{{ post.date | fechaEs }}</span><span class="blog-card-leer">Leer</span></div>
+          <div class="blog-card-meta"><span>{{ post.date | fechaEs }}</span><span class="blog-card-leer">Leer →</span></div>
         </div>
       </a>
       {%- else %}
