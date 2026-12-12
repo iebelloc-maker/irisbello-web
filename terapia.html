@@ -1793,19 +1793,16 @@
   .hero.hero-fullvh .hero-right { max-width: 380px; }
 }
 /* ── Foto del consultorio en "Mi rol en todo esto" ── */
-.rol-con-foto .rol-foto { margin: 0; overflow: hidden; }
-.rol-con-foto .rol-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.rol-con-foto .rol-inner-nuevo { grid-template-columns: 1fr; gap: 28px; align-items: start; }
-.rol-con-foto .rol-texto-nuevo { max-width: 600px; }
-/* Foto a media página, texto al lado */
-.rol-split { display: grid; grid-template-columns: 1fr 1fr; padding: 0; }
-.rol-split .rol-foto { min-height: 100%; }
-.rol-split .rol-foto img { object-position: 45% 60%; }
-.rol-split .rol-inner-nuevo { margin: 0; max-width: 640px; padding: 88px 64px; align-self: center; }
+.rol-con-foto { padding: 96px 0; }
+.rol-con-foto .rol-inner-nuevo { grid-template-columns: 5fr 7fr; gap: 72px; align-items: start; }
+.rol-con-foto .rol-foto { margin: 0; }
+.rol-con-foto .rol-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 60%; }
+.rol-con-foto .rol-label-nuevo { margin-bottom: 24px; }
+.rol-con-foto .rol-texto-nuevo { max-width: 560px; }
 @media (max-width: 900px) {
-  .rol-split { grid-template-columns: 1fr; }
-  .rol-split .rol-foto { aspect-ratio: 4 / 3; min-height: 0; }
-  .rol-split .rol-inner-nuevo { padding: 56px 24px 64px; }
+  .rol-con-foto { padding: 64px 0; }
+  .rol-con-foto .rol-inner-nuevo { grid-template-columns: 1fr; gap: 40px; padding: 0 24px; }
+  .rol-con-foto .rol-foto img { aspect-ratio: 4 / 3; }
 }
 </style>
 </head>
@@ -1975,17 +1972,19 @@
 
 
 <!-- ── MI ROL EN TODO ESTO ── -->
-<div class="rol-wrap-nuevo rol-con-foto rol-split">
-  <figure class="rol-foto">
-    <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
-  </figure>
+<div class="rol-wrap-nuevo rol-con-foto">
   <div class="rol-inner-nuevo reveal">
+    <figure class="rol-foto">
+      <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
+    </figure>
+    <div class="rol-cuerpo">
     <div class="rol-label-nuevo">Mi rol en todo esto</div>
     <div class="rol-texto-nuevo" style="max-width:600px;">
       <p>Mi papel es escucharte, entender qué estás viviendo y ayudarte a encontrar maneras de sentirte mejor y afrontar aquello que hoy te resulta difícil.</p>
       <p>Por ejemplo, dos personas pueden experimentar ansiedad y necesitar cosas diferentes. Por eso, antes de decidir cómo abordarla, me importa conocer cuándo aparece, qué la desencadena y cómo está afectando tu vida. No se trata de aplicar las mismas herramientas a todo el mundo, sino de encontrar las que tengan sentido para ti y te permitan recuperar tranquilidad y bienestar.</p>
       <p>Mi enfoque es integrador y se apoya en evidencia científica. Me he formado en terapia basada en la mentalización (MBT) en el Anna Freud Centre de Londres, además de EMDR, TCA, DBT y TCC. Voy eligiendo las herramientas según lo que necesites y lo que vayamos viendo en consulta. La idea es que puedas comprender mejor lo que te pasa, aprender a manejar lo que hoy te resulta difícil y sentirte más en paz contigo y con los demás.</p>
       <p>Quiero que te sientas en confianza conmigo. Voy a escucharte sin juzgarte.</p>
+    </div>
     </div>
   </div>
 </div>
