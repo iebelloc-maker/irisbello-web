@@ -1,6 +1,27 @@
-User-agent: *
-Allow: /
+# Buscadores y asistentes de IA: bienvenidos.
+# Si Cloudflare añade arriba un bloque "Cloudflare Managed content",
+# se desactiva en el panel de Cloudflare (Security > Settings > Bot traffic).
 
+User-agent: *
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: MistralAI-User
+Allow: /
 Disallow: /blog-plantilla-articulo.html
 
 Sitemap: https://irisbello.com/sitemap.xml
