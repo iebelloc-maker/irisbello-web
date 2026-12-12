@@ -1793,12 +1793,19 @@
   .hero.hero-fullvh .hero-right { max-width: 380px; }
 }
 /* ── Foto del consultorio en "Mi rol en todo esto" ── */
-.rol-lado-nuevo { display: flex; flex-direction: column; gap: 28px; }
-.rol-foto { margin: 0; overflow: hidden; }
-.rol-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 60%; }
-@media (max-width: 768px) {
-  .rol-lado-nuevo { gap: 20px; }
-  .rol-foto img { aspect-ratio: 4 / 3; }
+.rol-con-foto .rol-foto { margin: 0; overflow: hidden; }
+.rol-con-foto .rol-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rol-con-foto .rol-inner-nuevo { grid-template-columns: 1fr; gap: 28px; align-items: start; }
+.rol-con-foto .rol-texto-nuevo { max-width: 600px; }
+/* Foto a media página, texto al lado */
+.rol-split { display: grid; grid-template-columns: 1fr 1fr; padding: 0; }
+.rol-split .rol-foto { min-height: 100%; }
+.rol-split .rol-foto img { object-position: 45% 60%; }
+.rol-split .rol-inner-nuevo { margin: 0; max-width: 640px; padding: 88px 64px; align-self: center; }
+@media (max-width: 900px) {
+  .rol-split { grid-template-columns: 1fr; }
+  .rol-split .rol-foto { aspect-ratio: 4 / 3; min-height: 0; }
+  .rol-split .rol-inner-nuevo { padding: 56px 24px 64px; }
 }
 </style>
 </head>
@@ -1968,14 +1975,12 @@
 
 
 <!-- ── MI ROL EN TODO ESTO ── -->
-<div class="rol-wrap-nuevo">
+<div class="rol-wrap-nuevo rol-con-foto rol-split">
+  <figure class="rol-foto">
+    <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
+  </figure>
   <div class="rol-inner-nuevo reveal">
-    <div class="rol-lado-nuevo">
-      <div class="rol-label-nuevo">Mi rol<br>en todo esto</div>
-      <figure class="rol-foto">
-        <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
-      </figure>
-    </div>
+    <div class="rol-label-nuevo">Mi rol en todo esto</div>
     <div class="rol-texto-nuevo" style="max-width:600px;">
       <p>Mi papel es escucharte, entender qué estás viviendo y ayudarte a encontrar maneras de sentirte mejor y afrontar aquello que hoy te resulta difícil.</p>
       <p>Por ejemplo, dos personas pueden experimentar ansiedad y necesitar cosas diferentes. Por eso, antes de decidir cómo abordarla, me importa conocer cuándo aparece, qué la desencadena y cómo está afectando tu vida. No se trata de aplicar las mismas herramientas a todo el mundo, sino de encontrar las que tengan sentido para ti y te permitan recuperar tranquilidad y bienestar.</p>
