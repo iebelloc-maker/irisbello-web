@@ -1,7 +1,5 @@
 # Buscadores y asistentes de IA: bienvenidos.
 # Los robots que solo entrenan IA los gestiona Cloudflare (Training: Disallow).
-# Si Cloudflare añade arriba un bloque "Cloudflare Managed content",
-# se desactiva en el panel de Cloudflare (Security > Settings > Bot traffic).
 
 User-agent: *
 User-agent: Googlebot
