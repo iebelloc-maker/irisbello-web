@@ -277,6 +277,7 @@ eleventyExcludeFromCollections: true
 
     .blog-card-img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16/9;
       object-fit: cover;
       display: block;
@@ -478,7 +479,7 @@ eleventyExcludeFromCollections: true
       {%- for post in collections.posts | reverse %}
       <a href="{{ post.url | replace('index.html', '') }}" class="blog-card reveal visible" data-tema="{{ post.data.tema }}">
         {%- if post.data.imagen %}
-        <img src="{{ post.data.imagen }}" alt="{{ post.data.title }}" class="blog-card-img" loading="lazy">
+        <img src="{{ post.data.imagen }}" alt="{{ post.data.title }}" class="blog-card-img" loading="lazy"{{ post.data.imagen | medidas | safe }}>
         {%- endif %}
         <div class="blog-card-body">
           <span class="blog-card-tema">{{ post.data.tema }}</span>

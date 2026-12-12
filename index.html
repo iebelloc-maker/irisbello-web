@@ -1733,59 +1733,5 @@
   })();
 </script>
 
-<!-- EmailJS -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script>
-  (function() {
-    emailjs.init('i4aGHABY2ry5ZUykZ');
-
-    var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwjft8Nhp5XWZCrX8X5E7JYGVdJIk99004SipMKlGYNrO1eLm77s2uymvPj41udF8mUPw/exec';
-
-    document.getElementById('capsula-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-
-      var nombre = document.getElementById('capsula-nombre').value.trim();
-      var email  = document.getElementById('capsula-email').value.trim();
-      var btn    = this.querySelector('button');
-      var msg    = document.getElementById('capsula-msg');
-
-      btn.disabled = true;
-      btn.textContent = 'Enviando...';
-      msg.style.display = 'none';
-      msg.className = 'capsula-msg';
-
-      // 1. Guardar en Google Sheet
-      fetch(SCRIPT_URL, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ nombre: nombre, email: email, origen: 'Cápsula Mensual' })
-      })
-      .then(function() {
-        // 2. Enviar email de bienvenida via EmailJS (no bloquea el éxito)
-        emailjs.send('service_ec7wrag', 'template_25gcszs', {
-          from_name:  nombre,
-          from_email: email
-        }).catch(function(err) { console.warn('EmailJS:', err); });
-
-        // 3. Mostrar éxito siempre que Sheets respondió
-        msg.textContent = '¡Listo! Revisa tu bandeja de entrada.';
-        msg.classList.add('ok');
-        msg.style.display = 'block';
-        document.getElementById('capsula-form').reset();
-      })
-      .catch(function() {
-        msg.textContent = 'Hubo un error. Intenta de nuevo.';
-        msg.classList.add('error');
-        msg.style.display = 'block';
-      })
-      .finally(function() {
-        btn.disabled = false;
-        btn.textContent = 'Quiero recibirla';
-      });
-    });
-  })();
-</script>
-
 </body>
 </html>
