@@ -1792,15 +1792,13 @@
   .hero.hero-fullvh { height: auto !important; min-height: 0; padding: 6.5rem 4rem 7rem; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 4rem; align-items: center; }
   .hero.hero-fullvh .hero-right { max-width: 380px; }
 }
-/* ── Foto del consultorio en "Cómo suele ser el proceso" ── */
-.proceso-con-foto { grid-template-columns: 1fr 1fr; gap: 0; align-items: stretch; }
-.proceso-con-foto .proceso-paso-nuevo { order: 1; display: flex; flex-direction: column; justify-content: center; padding: 48px; }
-.proceso-foto { order: 2; margin: 0; min-height: 360px; overflow: hidden; }
-.proceso-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% 60%; }
+/* ── Foto del consultorio en "Mi rol en todo esto" ── */
+.rol-lado-nuevo { display: flex; flex-direction: column; gap: 28px; }
+.rol-foto { margin: 0; overflow: hidden; }
+.rol-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 60%; }
 @media (max-width: 768px) {
-  .proceso-con-foto { grid-template-columns: 1fr; }
-  .proceso-foto { order: 0; min-height: 0; aspect-ratio: 4 / 3; }
-  .proceso-con-foto .proceso-paso-nuevo { padding: 32px 24px; }
+  .rol-lado-nuevo { gap: 20px; }
+  .rol-foto img { aspect-ratio: 4 / 3; }
 }
 </style>
 </head>
@@ -1958,10 +1956,7 @@
   <div class="section-label" style="font-size:13px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--ambar-dorado);margin-bottom:20px;display:block;">Cómo suele ser el proceso</div>
   <h2 class="reveal">Empezamos por lo que estás viviendo hoy.</h2>
 
-  <div class="proceso-grid-nueva proceso-con-foto reveal">
-    <figure class="proceso-foto">
-      <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
-    </figure>
+  <div class="proceso-grid-nueva reveal" style="grid-template-columns:1fr;">
     <div class="proceso-paso-nuevo">
       <p style="font-size:17px;color:var(--texto-medio);line-height:1.85;margin-bottom:1.2rem;">En la primera sesión hablamos de lo que te trae a consulta y de lo que te gustaría que cambiara. Puedes empezar por donde te resulte más cómodo. A partir de ahí, vamos definiendo qué trabajar y avanzando hacia los cambios que buscas.</p>
       <p style="font-size:17px;color:var(--texto-medio);line-height:1.85;margin-bottom:1.2rem;">Durante el proceso iremos revisando cómo te encuentras y cómo se van notando esos cambios fuera de consulta. Buscamos que lo que vayamos consiguiendo también tenga un lugar en tu vida cotidiana.</p>
@@ -1975,7 +1970,12 @@
 <!-- ── MI ROL EN TODO ESTO ── -->
 <div class="rol-wrap-nuevo">
   <div class="rol-inner-nuevo reveal">
-    <div class="rol-label-nuevo">Mi rol<br>en todo esto</div>
+    <div class="rol-lado-nuevo">
+      <div class="rol-label-nuevo">Mi rol<br>en todo esto</div>
+      <figure class="rol-foto">
+        <img src="/images/consultorio-iris-bello-santo-domingo.jpg" alt="Consultorio de la Dra. Iris Bello en Santo Domingo" width="960" height="921" loading="lazy" decoding="async">
+      </figure>
+    </div>
     <div class="rol-texto-nuevo" style="max-width:600px;">
       <p>Mi papel es escucharte, entender qué estás viviendo y ayudarte a encontrar maneras de sentirte mejor y afrontar aquello que hoy te resulta difícil.</p>
       <p>Por ejemplo, dos personas pueden experimentar ansiedad y necesitar cosas diferentes. Por eso, antes de decidir cómo abordarla, me importa conocer cuándo aparece, qué la desencadena y cómo está afectando tu vida. No se trata de aplicar las mismas herramientas a todo el mundo, sino de encontrar las que tengan sentido para ti y te permitan recuperar tranquilidad y bienestar.</p>
